@@ -3,7 +3,7 @@
 </div>
 <br>
 
-## Randomly Choosing Keys/Values
+## Randomly Choosing Entries
 Rego has built in random choice functions
 ```js
 rego.random.key(); // returns a random key
