@@ -1,18 +1,18 @@
 # Rego Docs
-### [Home](https://github.com/nuttmegg/rego/wiki)
+### [Home](https://github.com/nuttmegg/stew/wiki)
 
 > ### Introduction
-> [Installation](https://github.com/nuttmegg/rego/wiki/Installation)<br>
-> [Creating Regos](https://github.com/nuttmegg/rego/wiki/Creating-Regos)<br>
+> [Installation](https://github.com/nuttmegg/stew/wiki/Installation)<br>
+> [Creating Stews](https://github.com/nuttmegg/stew/wiki/Creating-Stews)<br>
 
 > ### Information
-> [Getting Informaiton](https://github.com/nuttmegg/rego/wiki/Getting-Information)<br>
-> [Using Information](https://github.com/nuttmegg/rego/wiki/Using-Information)<br>
-> [Adding Information](https://github.com/nuttmegg/rego/wiki/Adding-Information)<br>
-> [Deleting Information](https://github.com/nuttmegg/rego/wiki/Deleting-Information)<br>
+> [Getting Informaiton](https://github.com/nuttmegg/stew/wiki/Getting-Information)<br>
+> [Using Information](https://github.com/nuttmegg/stew/wiki/Using-Information)<br>
+> [Adding Information](https://github.com/nuttmegg/stew/wiki/Adding-Information)<br>
+> [Deleting Information](https://github.com/nuttmegg/stew/wiki/Deleting-Information)<br>
 
 > ### Indexes
-> [Getting Indexes](https://github.com/nuttmegg/rego/wiki/Getting-Indexes)<br>
+> [Getting Indexes](https://github.com/nuttmegg/stew/wiki/Getting-Indexes)<br>
 
 > ### Random
-> [Randomly Choosing Entries](https://github.com/nuttmegg/rego/wiki/Randomly-Choosing-Entries)<br>
+> [Randomly Choosing Entries](https://github.com/nuttmegg/stew/wiki/Randomly-Choosing-Entries)<br>
