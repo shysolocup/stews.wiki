@@ -10,6 +10,12 @@ const { Rego } = require('rego');
 
 const rego = new Rego();
 ```
+If you want to make a blank rego with a certain type you can do this:
+```js
+const rego = new Rego('map'); // blank map or object rego
+
+const rego = new Rego('set'); // blank set or array rego
+```
 <br>
 
 ## Rego Parameters
