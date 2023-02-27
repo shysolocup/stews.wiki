@@ -1,4 +1,4 @@
-# Rego Docs
+# Stew Docs
 ### [Home](https://github.com/nuttmegg/stew/wiki)
 
 > ### Introduction
