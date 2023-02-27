@@ -10,3 +10,10 @@ npm i rego
 ```console
 npm i nuttmegg/rego
 ```
+<br>
+
+## Importing
+```js
+const { Rego } = require('rego');
+```
+<br>
