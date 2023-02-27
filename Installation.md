@@ -1,18 +1,18 @@
 <div align="center" text-align="center">
-<h1><u> Rego Documentation </u></h1>
+<h1><u> Stew Documentation </u></h1>
 </div>
 <br>
 
 ## Installation
 ```console
-npm i rego.js
+npm i stews
 ```
 ```console
-npm i nuttmegg/rego
+npm i nuttmegg/stew
 ```
 <br>
 
 ## Importing
 ```js
-const { Rego } = require('rego.js');
+const { Stew } = require('stews');
 ```
