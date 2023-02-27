@@ -4,7 +4,7 @@
 <br>
 
 ## Getting Indexes
-There are a few ways to get indexes of entries in rogos:
+There are a few ways to get indexes of entries in regos:
 > ### IndexOf
 > If you have experience with JavaScript this should be pretty self explanatory<br>
 > It gets the index of a key
