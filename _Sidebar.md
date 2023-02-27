@@ -15,5 +15,4 @@
 > [Getting Indexes](https://github.com/nuttmegg/rego/wiki/Getting-Indexes)<br>
 
 > ### Random
-> [Randomly Choosing Keys & Values](https://github.com/nuttmegg/rego/wiki/Randomly-Choosing-Keys-and-Values)<br>
 > [Randomly Choosing Entries](https://github.com/nuttmegg/rego/wiki/Randomly-Choosing-Entries)<br>
