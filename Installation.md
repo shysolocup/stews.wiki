@@ -16,4 +16,3 @@ npm i nuttmegg/rego
 ```js
 const { Rego } = require('rego');
 ```
-<br>
