@@ -1,0 +1,73 @@
+<div align="center" text-align="center">
+<h1><u> Rego Documentation </u></h1>
+</div>
+<br>
+
+## Using Information
+Using gathered information lets you do a lot more than the usual arrays objects etc
+> ### Length
+> Length returns a number of how many entries there are in a rego<br>
+> It also has the alias size
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego([1, 2, 3, 4]);
+>
+> object.length; // 2
+> array.length // 4
+> ```
+
+> ### IndexOf
+> IndexOf finds and returns the index of a key
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego(["a", "b", "c", "d"]);
+>
+> object.indexOf("b"); // 1
+> array.indexOf("c") // 2
+> ```
+
+> ### Joining
+> Joining is just converting it into a string<br>
+> it has an optional joiner which defaults to ","
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego([1, 2, 3, 4]);
+>
+> object.joinKeys(", "); // "a, b"
+> object.joinValues(", "); // "1, 2"
+>
+> array.join(", "); // "1, 2, 3, 4"
+> ```
+
+> ### ToString
+> ToString is essentially just to turn things into a string
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego([1, 2, 3, 4]);
+>
+> object.toString(); // "a,1,b,2"
+> array.toString(); // "1,2,3,4"
+> ```
+
+> ### Includes
+> Checks if a rego has a key<br>
+> Aliases are has() and contains()
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego(["a", "b", "c", "d"]);
+>
+> object.includes("a"); // true
+> object.includes("c"); // false
+>
+> array.includes("c"); // true
+> array.includes("e"); // false
+> ```
+
+> ### JSON Stringify and Parse
+> Stringify and parse are used for JSON stuff so it's included here too
+> If it isn't obvious it only works for objects
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+>
+> object.stringify(); // "{'a':1,'b':2}"
+> ```
