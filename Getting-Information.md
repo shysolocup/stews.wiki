@@ -38,3 +38,19 @@ Information can be gathered from Regos using a few methods:
 > array.list(); // [1, 2, 3, 4]
 > // arrays and sets don't work with pairs
 > ```
+
+> ### ForEach:
+> If you know anything about JavaScript forEach should be pretty self explanatory<br>
+> It essentially just loops through every entry
+> ```js
+> const object = new Rego({ "a": 1, "b": 2 });
+> const array = new Rego([1, 2, 3, 4]);
+> 
+> object.forEach( (key, value, index) => {
+>	// do stuff
+> });
+>
+> array.forEach( (value, index) => {
+>	// do stuff
+> });
+> ```
