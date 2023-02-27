@@ -12,7 +12,7 @@ const rego = new Rego();
 ```
 <br>
 
-## Rego Types
+## Rego Parameters
 Regos are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br>
 Objects and maps are made into maps and arrays and sets are made into sets
 ```js
