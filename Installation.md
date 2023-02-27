@@ -5,7 +5,7 @@
 
 ## Installation
 ```console
-npm i rego
+npm i rego.js
 ```
 ```console
 npm i nuttmegg/rego
