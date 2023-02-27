@@ -6,6 +6,8 @@
 ## Creating Regos
 When created, regos default to sets if nothing is given
 ```js
+const { Rego } = require('rego');
+
 const rego = new Rego();
 ```
 <br>
