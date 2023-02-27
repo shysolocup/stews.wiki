@@ -14,5 +14,5 @@ npm i nuttmegg/rego
 
 ## Importing
 ```js
-const { Rego } = require('rego');
+const { Rego } = require('rego.js');
 ```
