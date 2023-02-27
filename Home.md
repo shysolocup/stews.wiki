@@ -1,5 +1,5 @@
 <div align="center" text-align="center">
-<h2> Rego Documentation </h2>
+<h3> Rego Documentation </h3>
 Welcome to the Rego wiki pages where you can see all the documentation for Regos!<br><br>
 
 If you have any issues, bugs or suggestions report them [here](https://github.com/nuttmegg/rego/issues)
