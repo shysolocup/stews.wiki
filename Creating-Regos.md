@@ -13,7 +13,7 @@ const rego = new Rego();
 <br>
 
 ## Rego Types
-Regos are created under different guidelines depending on what is given and accept arrays, objects, maps and sets<br><br>
+Regos are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
 Objects and maps are made into maps and arrays and sets are made into sets
 ```js
 new Rego([ 1, 2, 3, 4 ]); // array
