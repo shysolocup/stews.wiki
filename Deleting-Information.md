@@ -1,9 +1,10 @@
 <div align="center" text-align="center">
-<h1><u> Stew Documentation </u></h1>
+<h1><u> Stews Documentation </u></h1>
 </div>
 <br>
 
 ## Deleting Information
+*Most of these also work for soups*<br><br>
 There are a few ways to delete information from stews:
 > ### Delete
 > Delete is probably the simplest one since it just deletes a given entry (key or index)<br>
