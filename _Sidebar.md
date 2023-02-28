@@ -1,4 +1,4 @@
-# Stew Docs
+# Stews Docs
 ### [Home](https://github.com/nuttmegg/stews/wiki)
 
 > ### Introduction
