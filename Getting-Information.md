@@ -29,7 +29,8 @@ Information can be gathered from stews using a few methods:
 > ### Stir List and Pair:
 > Stir returns the cooresponding type without having to use list or pair<br>
 > List returns an array while pair returns an object<br>
-> Pair only works on objects and maps<br>
+> Pair only works on objects and maps<br><br>
+> Stir also has the alias merge()
 > ```js
 > const object = new Stew({ "a": 1, "b": 2 });
 > const array = new Stew([1, 2, 3, 4]);
