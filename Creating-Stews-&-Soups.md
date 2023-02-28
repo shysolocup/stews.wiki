@@ -34,7 +34,7 @@ const soup = new Soup('array'); // blank array soup
 <br>
 
 ## Stew & Soup Parameters
-Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br>
+Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
 For stews objects are made into maps and arrays are made into sets<br>
 For soups maps are made into objects and sets are made into arrays
 ```js
