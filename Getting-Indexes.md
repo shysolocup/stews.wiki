@@ -16,16 +16,6 @@ There are a few ways to get indexes of entries in stews:
 > array.indexOf("c"); // 2
 > ```
 
-> ### Fetch
-> Fetch has an index value
-> ```js
-> const object = new Stew({ "a": 1, "b": 2 });
-> const array = new Stew(["a", "b", "c", "d"]);
->
-> object.fetch("b").index; // 1
-> array.fetch("c").index // 2
-> ```
-
 > ### ForEach
 > ForEach has an index value
 > ```js
