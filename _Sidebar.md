@@ -7,7 +7,7 @@
 > [Creating Stews & Soups](https://github.com/nuttmegg/stews/wiki/Creating-Stews-&-Soups)<br>
 
 > ### Information
-> [Getting Informaiton](https://github.com/nuttmegg/stews/wiki/Getting-Information)<br>
+> [Getting Information](https://github.com/nuttmegg/stews/wiki/Getting-Information)<br>
 > [Using Information](https://github.com/nuttmegg/stews/wiki/Using-Information)<br>
 > [Adding Information](https://github.com/nuttmegg/stews/wiki/Adding-Information)<br>
 > [Deleting Information](https://github.com/nuttmegg/stews/wiki/Deleting-Information)<br>
