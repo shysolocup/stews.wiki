@@ -11,7 +11,7 @@ Information can be gathered from stews using a few methods:
 > ```js
 > const stew = new Stew({ "a": 1, "b": 2 });
 > 
-> stew.fetch("b"); // {key: 'b', value: 2, index: 1}
+> stew.fetch("b"); // 2
 > stew.fetch(1); // same as the one above ^
 > ```
 
