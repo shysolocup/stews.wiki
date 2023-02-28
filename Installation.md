@@ -14,5 +14,5 @@ npm i nuttmegg/stews
 
 ## Importing
 ```js
-const { Stew } = require('stews');
+const { Stew, Soup } = require('stews');
 ```
