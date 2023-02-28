@@ -64,6 +64,17 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > array.includes("e"); // false
 > ```
 
+> ### Filter
+> Filter lets you filter out things you don't want<br>
+> Filtering maps/objects has a key, a value, and an index<br>
+> ```js
+> let object = new Stew({ "a": 1, "b": 2});
+>
+> object = object.filter( (entry) => {
+>	return entry.key != "a" // {'b': 2}
+> });
+> ``` 
+
 > ### JSON Stringify and Parse
 > Stringify and parse are used for JSON stuff so it's included here too
 > If it isn't obvious it only works for objects
