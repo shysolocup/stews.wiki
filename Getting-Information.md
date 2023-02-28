@@ -1,9 +1,10 @@
 <div align="center" text-align="center">
-<h1><u> Stew Documentation </u></h1>
+<h1><u> Stews Documentation </u></h1>
 </div>
 <br>
 
 ## Getting Information
+**MOST OF THESE ALSO WORK FOR SOUPS**<br><br>
 Information can be gathered from stews using a few methods:
 > ### Fetch:
 > Fetch takes an entry (either key or index) and returns info depending on what type the stew is<br>
