@@ -3,8 +3,8 @@
 </div>
 <br>
 
-## Creating Stews/Soups
-When created, stews and  default to sets if nothing is given
+## Creating Stews
+When created, stews default to sets if nothing is given
 ```js
 const { Stew } = require('stews');
 
@@ -15,6 +15,21 @@ If you want to make a blank stew with a certain type you can do this:
 const stew = new Stew('map'); // blank map or object stew
 
 const stew = new Stew('set'); // blank set or array stew
+```
+<br>
+
+## Creating Soups
+When created, soups default to arrays if nothing is given
+```js
+const { Soup } = require('stews');
+
+const soup = new Soup();
+```
+If you want to make a blank soup with a certain type you can do this:
+```js
+const soup = new Soup('object'); // blank object soup
+
+const soup = new Soup('array'); // blank array soup
 ```
 <br>
 
@@ -29,4 +44,5 @@ new Stew( [1, 2, 3, 4] ); // array is turned into a set
 
 new Soup( new Map([ ["a", 1], ["b", 2] ]) ); // map is turned into an object
 new Soup( new Set([1, 2, 3, 4]) ); // set is turned into an array
+// arrays and objects stay the same if given
 ```
