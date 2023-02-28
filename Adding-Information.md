@@ -4,6 +4,7 @@
 <br>
 
 ## Adding Information
+*Most of these also work for soups*<br><br>
 Information can be added to stews in two ways:
 > ### Pushing
 > Pushing adds a new entry to the end of the stew<br>
@@ -24,5 +25,16 @@ Information can be added to stews in two ways:
 > const array = new Stew( ["b", "c"] );
 >
 > object.pull("a", 1); // {'a': 1, 'b': 2}
+> array.pull("a"); // ["a", "b", "c"]
+> ```
+
+> ### Setting
+> Setting changes an entry<br>
+> Aliases are add() because it can also add stuff
+> ```js
+> const object = new Stew( {"a": 1} );
+> const array = new Stew( ["a", "b"] );
+>
+> object.set("a", 1); // {'a': 1, 'b': 2}
 > array.pull("a"); // ["a", "b", "c"]
 > ```
