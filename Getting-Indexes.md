@@ -1,9 +1,10 @@
 <div align="center" text-align="center">
-<h1><u> Stew Documentation </u></h1>
+<h1><u> Stews Documentation </u></h1>
 </div>
 <br>
 
 ## Getting Indexes
+*Most of these also work for soups*<br><br>
 There are a few ways to get indexes of entries in stews:
 > ### IndexOf
 > If you have experience with JavaScript this should be pretty self explanatory<br>
