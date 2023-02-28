@@ -4,7 +4,7 @@
 > ### Introduction
 > [Installation](https://github.com/nuttmegg/stews/wiki/Installation)<br>
 > [Stews Vs Soups](https://github.com/nuttmegg/stews/wiki/Stews-Vs-Soups)<br>
-> [Creating Stews](https://github.com/nuttmegg/stews/wiki/Creating-Stews)<br>
+> [Creating Stews & Soups](https://github.com/nuttmegg/stews/wiki/Creating-Stews-&-Soups)<br>
 
 > ### Information
 > [Getting Informaiton](https://github.com/nuttmegg/stews/wiki/Getting-Information)<br>
