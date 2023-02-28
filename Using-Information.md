@@ -75,7 +75,7 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 >	return entry.key != "a" // {'b': 2}
 > });
 >
-> array = array.filter( (entry) => {
+> array = array.filter( (entry, index) => {
 >	return entry != 4 // [1, 2, 3]
 > });
 > ``` 
