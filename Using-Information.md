@@ -69,9 +69,14 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > Filtering maps/objects has a key, a value, and an index<br>
 > ```js
 > let object = new Stew({ "a": 1, "b": 2});
+> let array = new Stew([ 1, 2, 3, 4 ]);
 >
 > object = object.filter( (entry) => {
 >	return entry.key != "a" // {'b': 2}
+> });
+>
+> array = array.filter( (entry) => {
+>	return entry != 4 // [1, 2, 3]
 > });
 > ``` 
 
