@@ -4,6 +4,7 @@
 <br>
 
 ## Using Information
+*Most of these also work for soups*<br><br>
 Using gathered information lets you do a lot more than the usual arrays objects etc
 > ### Length
 > Length returns a number of how many entries there are in a stew<br>
