@@ -1,5 +1,5 @@
 <div align="center" text-align="center">
-<h1><u> Stew Documentation </u></h1>
+<h1><u> Stews Documentation </u></h1>
 </div>
 <br>
 
@@ -19,7 +19,7 @@ const stew = new Stew('set'); // blank set or array stew
 <br>
 
 ## Stew Parameters
-Stew are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br>
+Stews are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br>
 Objects and maps are made into maps and arrays and sets are made into sets
 ```js
 new Stew([ 1, 2, 3, 4 ]); // array
