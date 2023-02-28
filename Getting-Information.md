@@ -4,7 +4,7 @@
 <br>
 
 ## Getting Information
-**MOST OF THESE ALSO WORK FOR SOUPS**<br><br>
+*Most of these also work for soups*<br><br>
 Information can be gathered from stews using a few methods:
 > ### Fetch:
 > Fetch takes an entry (either key or index) and returns info depending on what type the stew is<br>
