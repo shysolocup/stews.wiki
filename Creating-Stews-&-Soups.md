@@ -82,8 +82,9 @@ new Soup( new Set([1, 2, 3, 4]) ); // set is turned into an array
 new Soup( "abc" ); // string is turned into an array
 // arrays and objects stay the same if given
 ```
-Strings also have an optional splitter value that you can set if you want it to split a certain way
+Strings also have an optional splitter value that you can set if you want it to split a certain way<br>
+It defaults to "" meaning that it splits on every letter if you want to split on every word you can change it to " "
 ```js
-new Soup( "abc 123" ); // default '': ['a', 'b', 'c', '1', '2', '3']
-new Soup( "abc 123", ' '); // ['abc', '123']
+new Soup( "abc 123" ); // default "": ['a', 'b', 'c', '1', '2', '3']
+new Soup( "abc 123", " "); // ['abc', '123']
 ```
