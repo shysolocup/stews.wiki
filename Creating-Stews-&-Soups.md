@@ -34,7 +34,7 @@ const soup = new Soup('array'); // blank array soup
 <br>
 
 ## Creating From
-You can also create new stews/soups from other things like arrays, objects, sets, maps, and other stews and soups
+You can also create new stews/soups from other things like arrays, objects, sets, maps, strings, and other stews and soups
 ```js
 const { Stew, Soup } = require('stews');
 
@@ -43,16 +43,38 @@ const soup = Soup.from( [1, 1, 1, 1] ); // [1, 1, 1, 1]
 ```
 <br>
 
+## Brewing
+Strings, arrays and objects have a function called brew() which turns them into stews and soups<br>
+You can specify the type if not given it defaults to soups<br>
+It has the same effect as new and from()
+```js
+const { Stew, Soup } = require('stews');
+
+// you can leave the Soup ones blank because it defaults to soup
+let soup = string.brew(Soup);
+let stew = string.brew(Stew);
+
+let soup = array.brew(Soup);
+let stew = string.brew(Stew);
+
+let soup = object.brew(Soup);
+let stew = object.brew(Stew);
+```
+<br>
+
 ## Stew & Soup Parameters
 Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
+Strings if given are turned into arrays or sets if they don't specify the type<br>
 For stews objects are made into maps and arrays are made into sets<br>
 For soups maps are made into objects and sets are made into arrays
 ```js
 new Stew( {"a": 1, "b": 2} ); // object is turned into a map
 new Stew( [1, 2, 3, 4] ); // array is turned into a set
+new Stew("abc"); // string is turned into an set
 // sets and maps stay the same if given
 
 new Soup( new Map([ ["a", 1], ["b", 2] ]) ); // map is turned into an object
 new Soup( new Set([1, 2, 3, 4]) ); // set is turned into an array
+new Soup("abc"); // string is turned into an array
 // arrays and objects stay the same if given
 ```
