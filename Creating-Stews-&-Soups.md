@@ -38,8 +38,10 @@ You can also create new stews/soups from other things like arrays, objects, sets
 ```js
 const { Stew, Soup } = require('stews');
 
-Stew.from( [1, 1, 1, 1] ); // [1]
-Soup.from( [1, 1, 1, 1] ); // [1, 1, 1, 1]
+const stew = Stew.from( [1, 1, 1, 1] ); // [1]
+const soup = Soup.from( [1, 1, 1, 1] ); // [1, 1, 1, 1]
+```
+<br>
 
 ## Stew & Soup Parameters
 Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
