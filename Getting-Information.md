@@ -26,8 +26,8 @@ Information can be gathered from stews using a few methods:
 > stew.entries; // [ ['a', 1], ['b', 2] ]
 > ```
 
-> ### Stir List and Pair:
-> Stir returns the cooresponding type without having to use list or pair<br>
+> ### Pour List and Pair:
+> Pour returns the cooresponding type without having to use list or pair<br>
 > List returns an array while pair returns an object<br>
 > Pair only works on objects and maps<br><br>
 > Stir also has the alias merge()
@@ -35,11 +35,11 @@ Information can be gathered from stews using a few methods:
 > const object = new Stew({ "a": 1, "b": 2 });
 > const array = new Stew([1, 2, 3, 4]);
 >
-> object.stir(); // { a: 1, b: 2 }
+> object.pour(); // { a: 1, b: 2 }
 > object.list(); // [ ['a', 1], ['b', 2] ]
 > object.pair(); // { a: 1, b: 2 }
 >
-> array.stir(); // [1, 2, 3, 4]
+> array.pour(); // [1, 2, 3, 4]
 > array.list(); // [1, 2, 3, 4]
 > // arrays and sets don't work with pairs
 > ```
