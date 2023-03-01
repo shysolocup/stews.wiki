@@ -86,5 +86,6 @@ Strings also have an optional splitter value that you can set if you want it to 
 It defaults to "" meaning that it splits on every letter if you want to split on every word you can change it to " "
 ```js
 new Soup( "abc 123" ); // default "": ['a', 'b', 'c', '1', '2', '3']
+
 new Soup( "abc 123", " "); // ['abc', '123']
 ```
