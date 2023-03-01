@@ -12,9 +12,11 @@ const stew = new Stew();
 ```
 If you want to make a blank stew with a certain type you can do this:
 ```js
-const stew = new Stew('map'); // blank map or object stew
+const stew = new Stew(Map); // blank map stew
+const stew = new Stew(Object); // blank map stew
 
-const stew = new Stew('set'); // blank set or array stew
+const stew = new Stew(Set); // blank set stew
+const stew = new Stew(Array); // blank set stew
 ```
 <br>
 
@@ -27,9 +29,11 @@ const soup = new Soup();
 ```
 If you want to make a blank soup with a certain type you can do this:
 ```js
-const soup = new Soup('object'); // blank object soup
+const soup = new Soup(Object); // blank object soup
+const soup = new Soup(Map); // blank object soup
 
-const soup = new Soup('array'); // blank array soup
+const soup = new Soup(Array); // blank array soup
+const soup = new Soup(Set); // blank array soup
 ```
 <br>
 
