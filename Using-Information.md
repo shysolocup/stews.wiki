@@ -80,6 +80,62 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > });
 > ``` 
 
+> ### Mapping
+> Map lets you apply something to every entry
+> ```js
+> let object = new Stew({ "a": 1, "b": 2});
+> let array = new Stew([ 1, 2, 3, 4 ]);
+>
+> object = object.map( (value) => {
+>	return value * 10; // {'a': 10, 'b': 20}
+> });
+>
+> array = array.map( (value) => {
+>	return value * 10 // [10, 20, 30, 40]
+> });
+> ``` 
+
+> ### Swigging
+> Swig lets you use a function go through every entry and check for something<br>
+> Alias some()
+> ```js
+> let object = new Stew({ "a": 1, "b": 2});
+> let array = new Stew([ 1, 2, 3, 4 ]);
+>
+> object.swig( (key, value, index) => {
+>	return key == "a"; // true
+>	return key == "c"; // false
+> });
+>
+> array.swig( (value) => {
+>	return value == 1 // true
+>	return value == 5 // false
+> });
+> ``` 
+
+> ### Sorting
+> Sorting sorts the entries
+> ```js
+> let object = new Stew({ "b": 2, "a": 1});
+> let array = new Stew([ 4, 3, 1, 2 ]);
+>
+> object.sort(); // {'a': 1, 'b': 2}
+>
+> array.sort(); // [1, 2, 3, 4]
+> ``` 
+
+> ### Reversing
+> Reversing flips all the entries<br>
+> Alias flip()
+> ```js
+> let object = new Stew({ "a": 1, "b": 2});
+> let array = new Stew([ 1, 2, 3, 4 ]);
+>
+> object.reverse(); // {'b': 2, 'a': 1}
+>
+> array.sort(); // [4, 3, 2, 1]
+> ``` 
+
 > ### JSON Stringify and Parse
 > Stringify and parse are used for JSON stuff so it's included here too
 > If it isn't obvious it only works for objects
