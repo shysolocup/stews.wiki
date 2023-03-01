@@ -133,7 +133,7 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 >
 > object.reverse(); // {'b': 2, 'a': 1}
 >
-> array.sort(); // [4, 3, 2, 1]
+> array.reverse(); // [4, 3, 2, 1]
 > ``` 
 
 > ### JSON Stringify and Parse
