@@ -33,6 +33,14 @@ const soup = new Soup('array'); // blank array soup
 ```
 <br>
 
+## Creating From
+You can also create new stews/soups from other things like arrays, objects, sets, maps, and other stews and soups
+```js
+const { Stew, Soup } = require('stews');
+
+Stew.from( [1, 1, 1, 1] ); // [1]
+Soup.from( [1, 1, 1, 1] ); // [1, 1, 1, 1]
+
 ## Stew & Soup Parameters
 Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
 For stews objects are made into maps and arrays are made into sets<br>
