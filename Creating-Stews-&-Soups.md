@@ -68,7 +68,7 @@ let stew = object.brew(Stew);
 
 ## Stew & Soup Parameters
 Stews and soups are created under different guidelines depending on what is given, they take arrays, objects, maps and sets<br><br>
-Strings if given are turned into arrays or sets if they don't specify the type<br>
+Strings if given are turned into arrays or sets if they don't specify the type<br><br>
 For stews objects are made into maps and arrays are made into sets<br>
 For soups maps are made into objects and sets are made into arrays
 ```js
@@ -81,4 +81,9 @@ new Soup( new Map([ ["a", 1], ["b", 2] ]) ); // map is turned into an object
 new Soup( new Set([1, 2, 3, 4]) ); // set is turned into an array
 new Soup( "abc" ); // string is turned into an array
 // arrays and objects stay the same if given
+```
+Strings also have an optional splitter value that you can set if you want it to split a certain way
+```js
+new Soup( "abc 123" ); // default '': ['a', 'b', 'c', '1', '2', '3']
+new Soup( "abc 123", ' '); // ['abc', '123']
 ```
