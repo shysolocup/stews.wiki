@@ -81,7 +81,8 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > ``` 
 
 > ### Mapping
-> Map lets you apply something to every entry
+> Map lets you apply something to every entry<br>
+> On maps/objects it only applies to values
 > ```js
 > let object = new Stew({ "a": 1, "b": 2});
 > let array = new Stew([ 1, 2, 3, 4 ]);
@@ -114,7 +115,8 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > ``` 
 
 > ### Sorting
-> Sorting sorts the entries
+> Sorting sorts the entries<br>
+> Sorting writes over the current stew
 > ```js
 > let object = new Stew({ "b": 2, "a": 1});
 > let array = new Stew([ 4, 3, 1, 2 ]);
@@ -126,6 +128,7 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 
 > ### Reversing
 > Reversing flips all the entries<br>
+> Reversing writes over the current stew<br>
 > Alias flip()
 > ```js
 > let object = new Stew({ "a": 1, "b": 2});
