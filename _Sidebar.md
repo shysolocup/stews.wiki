@@ -10,7 +10,7 @@
 > [Getting Information](https://github.com/nuttmegg/stews/wiki/Getting-Information)<br>
 > [Using Information](https://github.com/nuttmegg/stews/wiki/Using-Information)<br>
 > [Adding Information](https://github.com/nuttmegg/stews/wiki/Adding-Information)<br>
-> [Deleting Information](https://github.com/nuttmegg/stews/wiki/Deleting-Information)<br>
+> [Removing Information](https://github.com/nuttmegg/stews/wiki/Removing-Information)<br>
 
 > ### Indexes
 > [Getting Indexes](https://github.com/nuttmegg/stews/wiki/Getting-Indexes)<br>
