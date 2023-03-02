@@ -3,9 +3,9 @@
 </div>
 <br>
 
-## Deleting Information
+## Removing Information
 *Most of these also work for soups*<br><br>
-There are a few ways to delete information from stews:
+There are a few ways to remove information from stews:
 > ### Delete
 > Delete is probably the simplest one since it just deletes a given entry (key or index)<br>
 > Has the aliases remove()
