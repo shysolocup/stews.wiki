@@ -1,5 +1,5 @@
 <div align="center" text-align="center">
-<h1><u> Stews Documentation </u></h1>
+<h1>🍲 <u>Stews Documentation</u> 🍲</h1>
 </div>
 <br>
 
