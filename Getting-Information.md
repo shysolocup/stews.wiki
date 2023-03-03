@@ -27,19 +27,28 @@ Information can be gathered from stews using a few methods:
 > ```
 
 > ### Pour List and Pair:
-> Pour returns the cooresponding type without having to use list or pair<br>
+> Pour returns either the cooresponding type or a given type without having to use list or pair<br>
 > List returns an array while pair returns an object<br>
 > Pair only works on objects and maps<br><br>
 > Pour also has the alias merge()
 > ```js
 > const object = new Stew({ "a": 1, "b": 2 });
-> const array = new Stew([1, 2, 3, 4]);
 >
 > object.pour(); // { a: 1, b: 2 }
+> object.pour(Array); // [ ["a", 1], ["b", 2] ]
+> object.pour(Map); // Map(2) { 'a' => 1, 'b' => 2 }
+>
 > object.list(); // [ ['a', 1], ['b', 2] ]
 > object.pair(); // { a: 1, b: 2 }
+> ```
+> ```js
+> const array = new Stew([1, 2, 3, 4]);
 >
 > array.pour(); // [1, 2, 3, 4]
+> array.pour(Set); // Set(4) { 1, 2, 3, 4 }
+> array.pour(String); // "1234"
+> array.pour(String, ' '); // "1 2 3 4"
+>
 > array.list(); // [1, 2, 3, 4]
 > // arrays and sets don't work with pairs
 > ```
