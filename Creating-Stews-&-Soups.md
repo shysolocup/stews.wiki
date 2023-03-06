@@ -52,8 +52,6 @@ Strings, arrays, objects, maps, and sets all have a function called brew() which
 You can specify the type if not given it defaults to soups<br>
 It has the same effect as new and from()
 ```js
-const { Stew, Soup } = require('stews');
-
 // you can leave the Soup ones blank because it defaults to soup
 let soup = string.brew(Soup);
 let stew = string.brew(Stew);
