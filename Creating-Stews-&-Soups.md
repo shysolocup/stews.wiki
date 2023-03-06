@@ -48,7 +48,7 @@ const soup = Soup.from( [1, 1, 1, 1] ); // [1, 1, 1, 1]
 <br>
 
 ## Brewing
-Strings, arrays and objects have a function called brew() which turns them into stews and soups<br>
+Strings, arrays, objects, maps, and sets all have a function called brew() which turns them into stews or soups<br>
 You can specify the type if not given it defaults to soups<br>
 It has the same effect as new and from()
 ```js
@@ -63,6 +63,12 @@ let stew = string.brew(Stew);
 
 let soup = object.brew(Soup);
 let stew = object.brew(Stew);
+
+let soup = map.brew(Soup);
+let stew = map.brew(Stew);
+
+let soup = set.brew(Soup);
+let stew = set.brew(Stew);
 ```
 <br>
 
