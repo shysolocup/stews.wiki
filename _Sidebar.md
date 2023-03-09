@@ -6,6 +6,27 @@
 > [Stews Vs Soups](https://github.com/nuttmegg/stews/wiki/Stews-Vs-Soups)<br>
 > [Creating Stews & Soups](https://github.com/nuttmegg/stews/wiki/Creating-Stews-&-Soups)<br>
 
+> ### Getting Information
+> - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
+> - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
+> - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
+> - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
+> - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
+> - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
+> - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
+> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
+
+> ### Adding information
+> - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
+> - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
+> - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
+
+> ### Removing Information
+> - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
+> - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
+> - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+
 > ### Methods
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
 > - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
