@@ -4,7 +4,7 @@
 <br>
 
 > # valueOf
-> **Description:** Finds the value for an entry<br>
+> **Description:** Finds a value from a given index or key<br>
 > **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Value`<br>
 > **Call:** object.valueOf(entry)
