@@ -8,6 +8,8 @@
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
+> - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
