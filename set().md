@@ -3,7 +3,7 @@
 </div>
 <br>
 
-> # pull()
+> # set()
 > **Description:** Sets an entry to a new value<br>
 > **Arguments:** `entry`: index or key, `value`<br>
 > **Returns:** `None`<br>
