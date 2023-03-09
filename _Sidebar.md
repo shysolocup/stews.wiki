@@ -52,5 +52,9 @@
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [toString()](https://github.com/nuttmegg/stews/wiki/toString())<br>
+> - [join()](https://github.com/nuttmegg/stews/wiki/join())<br>
+> - [joinKeys()](https://github.com/nuttmegg/stews/wiki/joinKeys())<br>
+> - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
 
 <br>
