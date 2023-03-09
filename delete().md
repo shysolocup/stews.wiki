@@ -7,7 +7,7 @@
 > **Description:** deletes an entry<br>
 > **Arguments:** `entry`: index or key<br>
 > **Aliases:** remove()<br>
-> **Returns:** `None`<br>
+> **Returns:** `Object(key, value, index) || Object(value, index)`<br>
 > **Calls:** 
 > - object.delete(entry);
 > - delete object[entry];
