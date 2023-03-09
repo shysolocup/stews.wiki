@@ -17,6 +17,7 @@
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
+> - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 
 > ### Adding information
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
@@ -44,6 +45,7 @@
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
+> - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
