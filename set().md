@@ -28,7 +28,8 @@
 > soupList.c = "b";
 > soupList["c"] = "b";
 > soupList[2] = "c";
->
+> ```
+> ```js
 > // pairs
 > let stewObj = new Stew( {"key": "other value", "key2": "another value"} ); // Map(1) { 'key' => 'other value', 'key2' => 'another value' }
 > let soupObj = new Soup( {"key": "other value", "key2": "another value"} ); // {key: 'other value', key2: 'another value'}
