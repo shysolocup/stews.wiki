@@ -4,7 +4,7 @@
 <br>
 
 > # keyOf
-> **Description:** Finds the key for an entry<br>
+> **Description:** Finds a key from a given index or key<br>
 > **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Key`<br>
 > **Call:** object.keyOf(entry)
