@@ -47,5 +47,37 @@
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 
 > ### All Methods
+> - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
+> - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
+> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
+> - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
+> - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
+> - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
+> - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
+> - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
+> - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
+> - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
+> - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
+> - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
+> - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
+> - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
+> - [isSoup()](https://github.com/nuttmegg/stews/wiki/isSoup())<br>
+> - [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
+> - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
+> - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
+> - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
+> - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
+> - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
+> - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
+> - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
+> - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
+> - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
+> - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
+> - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
+> - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 
 <br>
