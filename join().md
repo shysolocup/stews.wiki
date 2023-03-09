@@ -5,7 +5,7 @@
 
 > # join()
 > **Description:** joins the keys into a string<br>
-> **Arguments:** `?joiner`
+> **Arguments:** `?joiner`<br>
 > **Returns:** `String`<br>
 > **Call:** object.join(?joiner);
 > ```js
