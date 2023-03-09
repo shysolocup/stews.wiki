@@ -4,7 +4,7 @@
 <br>
 
 > # entryOf
-> **Description:** Finds the entry from a given index or key<br>
+> **Description:** Finds an entry from a given index or key<br>
 > **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Array`<br>
 > **Call:** object.entryOf(entry)
