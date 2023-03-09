@@ -36,6 +36,7 @@
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
+> - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
 
 > ### Removing Information
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
