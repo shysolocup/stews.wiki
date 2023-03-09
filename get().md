@@ -16,9 +16,19 @@
 > let list = new Stew( ["a", "b", "c", "d"] );
 > let pair = new Stew( {"key0": "value0", "key1": "value1"} );
 >
+> // lists
 > list.get('a'); // "a"
-> list.get(0); // "a"
+> pair["a"]; // "a"
+> pair.a; // "a"
 >
+> list.get(0); // "a"
+> list[0]; // "a"
+>
+> // pairs
 > pair.get("key0"); // "value0"
+> pair["key0"]; // "value0"
+> pair.key0; // "value0"
+>
 > pair.get(0); // "value0"
+> pair[0]; // "value0"
 > ```
