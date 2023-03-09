@@ -21,8 +21,6 @@
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
-> - [list()](https://github.com/nuttmegg/stews/wiki/list())<br>
-> - [pair()](https://github.com/nuttmegg/stews/wiki/pair())<br>
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
