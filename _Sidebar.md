@@ -8,6 +8,7 @@
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
@@ -16,7 +17,6 @@
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
-> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 
 > ### Adding information
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
@@ -35,6 +35,7 @@
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
@@ -43,7 +44,6 @@
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
-> - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
