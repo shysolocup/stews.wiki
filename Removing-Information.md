@@ -15,6 +15,13 @@ There are a few ways to remove information from stews:
 >
 > object.delete(1); // {'a': 1, 'c': 3}
 > array.delete("b"); // ['a', 'c', 'd']
+>
+> // or
+>
+> delete object[1]; // {'a': 1, 'c': 3}
+> delete object["c"]; // {'a': 1, 'c': 3}
+> delete object.c; // {'a': 1, 'c': 3}
+> // all of those work for arrays too
 > ```
 
 > ### Pop
