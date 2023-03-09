@@ -26,6 +26,8 @@
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
+> - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
+> - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 
 > ### Removing Information
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
@@ -57,6 +59,8 @@
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
+> - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
+> - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
