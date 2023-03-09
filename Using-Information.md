@@ -71,12 +71,12 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > let object = new Stew({ "a": 1, "b": 2});
 > let array = new Stew([ 1, 2, 3, 4 ]);
 >
-> object = object.filter( (entry) => {
->	return entry.key != "a" // {'b': 2}
+> object = object.filter( (key, value, index) => {
+>	return key != "a" // {'b': 2}
 > });
 >
-> array = array.filter( (entry, index) => {
->	return entry != 4 // [1, 2, 3]
+> array = array.filter( (value, index) => {
+>	return value != 4 // [1, 2, 3]
 > });
 > ``` 
 
@@ -124,6 +124,8 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > object.sort(); // {'a': 1, 'b': 2}
 >
 > array.sort(); // [1, 2, 3, 4]
+>
+> array.sort( (a, b) => { return b - a; }); // [4, 3, 2, 1] 
 > ``` 
 
 > ### Reversing
@@ -139,9 +141,8 @@ Using gathered information lets you do a lot more than the usual arrays objects 
 > array.reverse(); // [4, 3, 2, 1]
 > ``` 
 
-> ### JSON Stringify and Parse
-> Stringify and parse are used for JSON stuff so it's included here too
-> If it isn't obvious it only works for objects
+> ### JSON Stringify
+> Stringify changes things into a string but better than toString() because it has indent and stuff
 > ```js
 > const object = new Stew({ "a": 1, "b": 2 });
 >
