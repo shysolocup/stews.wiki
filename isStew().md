@@ -10,7 +10,6 @@
 > ```js
 > const { Stew, Soup } = require('stews');
 >
-> // it works the same way for soups to save time I won't do both
 > let stew = new Stew();
 > let soup = new Soup();
 >
