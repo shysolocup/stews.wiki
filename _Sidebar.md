@@ -22,7 +22,9 @@
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
-> - [isPair()](https://github.com/nuttmegg/stews/wiki/isList())<br>
+> - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
+> - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
+> - [isSoup()](https://github.com/nuttmegg/stews/wiki/isSoup())<br>
 > - [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
 
 > ### Adding/Editing information
