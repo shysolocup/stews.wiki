@@ -6,7 +6,7 @@
 > # reverse()
 > **Description:** Reverses each entry of a stew/soup<br>
 > **Returns:** `Stew/Soup`<br>
-> **Aliases: flip()<br>
+> **Aliases:** flip()<br>
 > **Call:** object.reverse();
 > ```js
 > const { Stew, Soup } = require('stews');
