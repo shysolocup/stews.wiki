@@ -6,7 +6,7 @@
 > # swig()
 > **Description:** Lets you go through each entry in a stew/soup but be more specific than includes() or forEach()<br>
 > **Returns:** `Object(key, value, index) || Object(value, index)`, `Boolean`<br>
-> **Aliases:** some()
+> **Aliases:** some()<br>
 > **Calls:** 
 > - object.swig( (key, value, index) => {});
 > - object.swig( (value, index) => {});
