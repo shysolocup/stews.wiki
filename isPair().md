@@ -15,6 +15,6 @@
 > let list = new Stew( Array );
 > let pair = new Stew( Object );
 >
-> list.isList(); // false
-> list.isList(); // true
+> list.isPair(); // false
+> list.isPair(); // true
 > ```
