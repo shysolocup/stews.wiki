@@ -21,7 +21,7 @@
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
 
-> ### Adding/Changing information
+> ### Adding/Editing information
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
