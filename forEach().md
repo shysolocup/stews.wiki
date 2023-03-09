@@ -17,16 +17,16 @@
 > let pair = new Stew( {"key0": "value0", "key1": "value1"} );
 >
 > list.forEach( (value, index) => {
->	console.log(value, index);
->	// a 0
->	// b 1
->	// c 2
->	// d 3 
+>		console.log(value, index);
+>		// a 0
+>		// b 1
+>		// c 2
+>		// d 3 
 > });
 >
 > pair.forEach( (key, value, index) => {
->	console.log(key, value, index);
->	// key0 value0 0
->	// key1 value1 1
+>		console.log(key, value, index);
+>		// key0 value0 0
+>		// key1 value1 1
 > });
 > ```
