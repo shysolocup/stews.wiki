@@ -13,7 +13,19 @@
 > [Removing Information](https://github.com/nuttmegg/stews/wiki/Removing-Information)<br>
 
 > ### Methods
-> Coming Soon
+> - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
+> - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
+> - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
+> - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
+> - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
+> - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
+> - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
+> - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
+> - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
+> - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
+> - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
+> - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
 
 > ### Indexes
 > [Getting Indexes](https://github.com/nuttmegg/stews/wiki/Getting-Indexes)<br>
