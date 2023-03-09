@@ -18,16 +18,32 @@
 > stewList.set('c', 'b'); // Set(3) {'a', 'b', 'd'}
 > stewList.set(2, 'c'); // Set(3) {'a', 'b', 'c'}
 >
+> stewList.c = "b";
+> stewList["c"] = "b";
+> stewList[2] = "c";
+>
 > soupList.set('c', 'b'); // ['a', 'b', 'd']
 > soupList.set(2, 'c'); // ['a', 'b', 'c']
+>
+> soupList.c = "b";
+> soupList["c"] = "b";
+> soupList[2] = "c";
 >
 > // pairs
 > let stewObj = new Stew( {"key": "other value", "key2": "another value"} ); // Map(1) { 'key' => 'other value', 'key2' => 'another value' }
 > let soupObj = new Soup( {"key": "other value", "key2": "another value"} ); // {key: 'other value', key2: 'another value'}
 >
-> stewList.set('key', 'value'); // Map(1) { 'key' => 'value', 'key2' => 'another value' }
-> soupList.set('key', 'value'); // {key: 'value', key2: 'another value'}
+> stewObj.set('key', 'value'); // Map(1) { 'key' => 'value', 'key2' => 'another value' }
+> stewObj.set(1, 'other value'); // Map(1) { 'key' => 'value', 'key2' => 'other value' }
 >
-> stewList.set(1, 'other value'); // Map(1) { 'key' => 'value', 'key2' => 'other value' }
-> soupList.set(1, 'other value'); // {key: 'value', key2: 'other value'}
+> stewObj['key'] = 'value';
+> stewObj.key = "value";
+> stewObj[0] = "value";
+>
+> soupObj.set('key', 'value'); // {key: 'value', key2: 'another value'}
+> soupObj.set(1, 'other value'); // {key: 'value', key2: 'other value'}
+>
+> soupObj['key'] = 'value';
+> soupObj.key = "value";
+> soupObj[0] = "value";
 > ```
