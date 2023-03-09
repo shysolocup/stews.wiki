@@ -12,5 +12,8 @@
 > [Adding Information](https://github.com/nuttmegg/stews/wiki/Adding-Information)<br>
 > [Removing Information](https://github.com/nuttmegg/stews/wiki/Removing-Information)<br>
 
+> ### Methods
+> Coming Soon
+
 > ### Indexes
 > [Getting Indexes](https://github.com/nuttmegg/stews/wiki/Getting-Indexes)<br>
