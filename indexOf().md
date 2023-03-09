@@ -4,7 +4,7 @@
 <br>
 
 > # indexOf
-> **Description:** Finds the index for an entry<br>
+> **Description:** Finds an index from a given key<br>
 > **Arguments:** `entry`(key)<br>
 > **Returns:** `Number`<br>
 > **Call:** object.indexOf(entry)
