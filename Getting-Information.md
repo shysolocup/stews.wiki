@@ -6,6 +6,23 @@
 ## Getting Information
 *Most of these also work for soups*<br><br>
 Information can be gathered from stews using a few methods:
+> ### Key and Index
+> Using the key or the index you can get info
+>```js
+> const object = new Stew( {"a": 1, "b": 2, "c": 3} );
+> const list = new Stew( ["a", "b", "c"] );
+>
+> object[0]; // 1
+> object["a"]; // 1
+> object.a; // 1
+> object[1]; // 2
+> object.b; // 2
+>
+> list[0]; // "a"
+> list[1]; // "c"
+> list.a; // "a"
+> ```
+
 > ### Fetch:
 > Fetch takes an entry (either key or index) and returns info depending on what type the stew is<br>
 > Fetch has the aliases get() and find()
