@@ -17,9 +17,14 @@
 > - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
+> - [length](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
+> - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
+> - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
+> - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
