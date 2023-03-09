@@ -8,7 +8,7 @@
 Information can be added to stews in two ways:
 > ### Pushing
 > Pushing adds a new entry to the end of the stew<br>
-> Aliases are add() and set()
+> Aliases are add()
 > ```js
 > const object = new Stew( {"a": 1} );
 > const array = new Stew( ["a", "b"] );
@@ -30,7 +30,6 @@ Information can be added to stews in two ways:
 
 > ### Setting
 > Setting changes or adds an entry in the stew<br>
-> Aliases are add() because it can also add stuff
 > ```js
 > const object = new Stew( {"a": 2} );
 > const array = new Stew( ["r", "b", "c"] );
@@ -38,6 +37,11 @@ Information can be added to stews in two ways:
 > object.set("a", 1); // {'a': 1}
 > object.set(0, 1) // {'a': 1}
 >
+> object["a"] = 1; // {'a': 1}
+> object[0] = 1; // {'a': 1}
+> object.a = 1; // {'a': 1}
+>
 > array.set("r", "a"); // ["a", "b", "c"]
 > array.set(0, "a"); // ["a", "b", "c"]
+> // all of the ones with object work here too
 > ```
