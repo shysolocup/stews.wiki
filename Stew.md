@@ -4,7 +4,7 @@
 <br>
 
 > # Stew
-> **Description:** Stews don't allow duplicates in lists<br>
+> **Description:** Stews are built from sets and maps and don't allow duplicates in lists<br>
 > **Arguments:** `?object`, `?splitter`<br>
 > **Returns:** `[class Stew]`<br>
 > **Call:** new Stew(?object, ?splitter);
