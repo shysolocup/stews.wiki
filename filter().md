@@ -3,10 +3,9 @@
 </div>
 <br>
 
-> # clear()
-> **Description:** goes through every entry to check and filter out given information<br>
-> **Arguments:**
-> **Returns:** `Stew/Soup`<br>
+> # filter()
+> **Description:** goes through each entry to check and filter out given information<br>
+> **Returns:** `Object(key, value, index) || Object(value, index)`, `Stew/Soup`<br>
 > **Call:** object.filter();
 > ```js
 > const { Stew, Soup } = require('stews');
