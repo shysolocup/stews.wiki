@@ -29,6 +29,7 @@
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 
 > ### All Methods
@@ -55,6 +56,7 @@
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [toString()](https://github.com/nuttmegg/stews/wiki/toString())<br>
 > - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
