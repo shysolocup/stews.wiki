@@ -8,6 +8,7 @@
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
@@ -36,6 +37,7 @@
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
