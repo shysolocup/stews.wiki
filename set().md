@@ -21,7 +21,7 @@
 > soupList.set('c', 'b'); // ['a', 'b', 'd']
 > soupList.set(2, 'c'); // ['a', 'b', 'c']
 >
-> // objects
+> // pairs
 > let stewObj = new Stew( {"key": "other value", "key2": "another value"} ); // Map(1) { 'key' => 'other value', 'key2' => 'another value' }
 > let soupObj = new Soup( {"key": "other value", "key2": "another value"} ); // {key: 'other value', key2: 'another value'}
 >
