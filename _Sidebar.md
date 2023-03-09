@@ -28,7 +28,7 @@
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
 
-> ### Methods
+> ### All Methods
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
 > - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
