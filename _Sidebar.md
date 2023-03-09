@@ -8,7 +8,6 @@
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
-> - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
@@ -19,6 +18,11 @@
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
+
+> ### Checking Information
+> - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
+> - [isPair()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
 
 > ### Adding/Editing information
