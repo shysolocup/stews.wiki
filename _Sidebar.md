@@ -17,7 +17,7 @@
 > - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
-> - [length](https://github.com/nuttmegg/stews/wiki/keys)<br>
+> - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
