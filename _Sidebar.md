@@ -47,6 +47,11 @@
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 
 > ### All Methods
+> - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
+> - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
+> - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
+> - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
+> - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
