@@ -6,6 +6,15 @@
 > [Stews Vs Soups](https://github.com/nuttmegg/stews/wiki/Stews-Vs-Soups)<br>
 > [Creating Stews & Soups](https://github.com/nuttmegg/stews/wiki/Creating-Stews-&-Soups)<br>
 
+> ### Basic Stuff
+> - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
+> - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
+> - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
+> - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
+> - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [Stew.prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
+> - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
+
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
@@ -51,7 +60,9 @@
 > - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
-> - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())
+> - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [Stew.prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
+> - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
