@@ -32,6 +32,7 @@
 
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
 > - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
@@ -77,6 +78,7 @@
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
 > - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
