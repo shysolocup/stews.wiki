@@ -5,9 +5,10 @@
 
 > # front()
 > **Description:** Gets the first entry in the stew/soup<br>
-> **Aliases:** first()<br>
+> **Arguments:** `?offset`<br>
+> **Aliases:** first(), start()<br>
 > **Returns:** `Object(key, value, index) || value`<br>
-> **Call:** object.front();
+> **Call:** object.front(?offset);
 > ```js
 > const { Stew, Soup } = require('stews');
 >
