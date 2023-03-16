@@ -5,9 +5,10 @@
 
 > # back()
 > **Description:** Gets the last entry in the stew/soup<br>
-> **Aliases:** last()<br>
+> **Arguments:** `?offset`<br>
+> **Aliases:** last(), end()<br>
 > **Returns:** `Object(key, value, index) || value`<br>
-> **Call:** object.back();
+> **Call:** object.back(?offset);
 > ```js
 > const { Stew, Soup } = require('stews');
 >
