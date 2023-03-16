@@ -14,6 +14,9 @@
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
+> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
+> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
@@ -64,6 +67,9 @@
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
+> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
+> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
