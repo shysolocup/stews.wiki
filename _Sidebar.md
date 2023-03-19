@@ -14,7 +14,7 @@
 > - [Stew.prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
-> - [Soup.fromEntries()](https://github.com/nuttmegg/stews/wiki/Stew.fromEntries())<br>
+> - [Soup.fromEntries()](https://github.com/nuttmegg/stews/wiki/Soup.fromEntries())<br>
 > - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
@@ -71,7 +71,7 @@
 > - [Stew.prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
-> - [Soup.fromEntries()](https://github.com/nuttmegg/stews/wiki/Stew.fromEntries())<br>
+> - [Soup.fromEntries()](https://github.com/nuttmegg/stews/wiki/Soup.fromEntries())<br>
 > - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
