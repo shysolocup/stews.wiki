@@ -13,5 +13,5 @@
 >
 > let json = JSON.stringify( {"key0": "value0", "key1": "value1"} ); // "{"key0":"value0","key1":"value1"}"
 >
-> let stew = Stew.parse(json); // Stew { insides: { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
+> let stew = Stew.parse(json); // Stew { insides: Map(2) { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
 > ```
