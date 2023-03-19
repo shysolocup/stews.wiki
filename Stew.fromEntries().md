@@ -13,5 +13,5 @@
 >
 > let entries = [ ["key0", "value0"], ["key1", "value1"] ];
 >
-> let stew = Stew.fromEntries(entries); // Stew { insides: { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
+> let stew = Stew.fromEntries(entries); // Stew { insides: Map(2) { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
 > ```
