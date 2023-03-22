@@ -7,13 +7,10 @@
 To set stews up for HTML you can [install the source code](https://github.com/nuttmegg/stews/blob/main/index.js) then edit it to put in your own directory
 <br><br>
 
-## Editing For HTML
+## Setting Up
 After you have the source code downloaded create a new folder called stews then create a file called index.js<br>
-Once you have that what you need to do is go down to the bottom of the code and remove this line
-```js
-module.exports = { Stew, Soup, random };
-```
-<br>
+From there it should be ready to import.
+<br><br>
 
 ## Importing
 After that in your HTML file you should do something like this to import it
