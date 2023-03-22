@@ -3,9 +3,9 @@
 
 > ### Introduction
 > [Installation](https://github.com/nuttmegg/stews/wiki/Installation)<br>
-> [HTML Setup](https://github.com/nuttmegg/stews/wiki/HTML-Setup)<br>
 > [Stews Vs Soups](https://github.com/nuttmegg/stews/wiki/Stews-Vs-Soups)<br>
 > [Creating Stews & Soups](https://github.com/nuttmegg/stews/wiki/Creating-Stews-&-Soups)<br>
+> [HTML Setup](https://github.com/nuttmegg/stews/wiki/HTML-Setup)<br>
 
 > ### Basic Stuff
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
