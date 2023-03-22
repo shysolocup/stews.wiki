@@ -4,7 +4,7 @@
 <br>
 
 ## Installation
-To set stews up for HTML you can [install the source code](https://github.com/nuttmegg/stews/blob/main/index.js) then edit it to put in your own directory
+To set stews up for HTML you can [install the source code](https://github.com/nuttmegg/stews/blob/main/index.js) then put it in your own directory
 <br><br>
 
 ## Setting Up
