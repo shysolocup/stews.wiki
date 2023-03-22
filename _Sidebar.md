@@ -57,6 +57,7 @@
 
 > ### Removing Information
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
+> - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
@@ -106,6 +107,7 @@
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
+> - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
