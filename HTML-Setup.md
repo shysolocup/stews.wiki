@@ -4,6 +4,7 @@
 <br>
 
 ## Installation
+*Note: Some things may not function as intended because of HTML spaghetti*<br>
 To set stews up for HTML you can [install the source code](https://github.com/nuttmegg/stews/blob/main/index.js) then put it in your own directory
 <br><br>
 
