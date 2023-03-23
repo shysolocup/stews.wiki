@@ -7,4 +7,8 @@
 > **Description:** returns a random entry in a string, array, object, set, map, stew or soup<br>
 > **Arguments:** `object`<br>
 > **Returns:** `entry`<br>
-> **Call:** random.choice(object)
+> **Calls:** 
+> ```js
+> random.choice(object)
+> object.random.choice();
+> ```
