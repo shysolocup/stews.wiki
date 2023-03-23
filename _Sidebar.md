@@ -19,7 +19,6 @@
 > - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
-> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
 
 > ### Random
 > - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
