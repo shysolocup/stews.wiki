@@ -20,12 +20,6 @@
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 
-> ### Random
-> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
-> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
-> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
-> - [random.index()](https://github.com/nuttmegg/stews/wiki/random.index())<br>
-
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
@@ -58,6 +52,7 @@
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
+> - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
 
 > ### Removing Information
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
@@ -67,6 +62,12 @@
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
+
+> ### Random
+> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
+> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
+> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
+> - [random.index()](https://github.com/nuttmegg/stews/wiki/random.index())<br>
 
 > ### All Methods
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
@@ -80,10 +81,6 @@
 > - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
-> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
-> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
-> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
-> - [random.index()](https://github.com/nuttmegg/stews/wiki/random.index())<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
@@ -111,6 +108,7 @@
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
+> - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
@@ -118,6 +116,9 @@
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
-> - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
+> - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
+> - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
+> - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
+> - [random.index()](https://github.com/nuttmegg/stews/wiki/random.index())<br>
 
 <br>
