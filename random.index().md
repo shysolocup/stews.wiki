@@ -7,4 +7,8 @@
 > **Description:** returns a random index in a string, array, object, set, map, stew or soup<br>
 > **Arguments:** `object`<br>
 > **Returns:** `Number`<br>
-> **Call:** random.index(object)
+> **Calls:** 
+> ```js
+> random.index(object)
+> object.random.index();
+> ```
