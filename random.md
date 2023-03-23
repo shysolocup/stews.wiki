@@ -9,4 +9,7 @@
 > **Call:** 
 > ```js
 > const { random } = require('stews');
+>
+> random
+> object.random
 > ```
