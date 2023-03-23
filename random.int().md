@@ -5,7 +5,7 @@
 
 > # random.int()
 > **Description:** returns a random number between the min and the max value<br>
-> **Aliases:** random.number()<br>
+> **Aliases:** random.number(), random.randint()<br>
 > **Arguments:** `min`, `max`<br>
 > **Returns:** `Number`<br>
-> **Call:** random.int(min, max)
+> **Call:** random.int(min, max);
