@@ -119,6 +119,7 @@
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
+> - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
 > - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
 > - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
 > - [random.choice()](https://github.com/nuttmegg/stews/wiki/random.choice())<br>
