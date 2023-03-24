@@ -7,7 +7,7 @@
 > **Description:** Adds, removes, and or overwrites entries in a stew/soup<br>
 > **Arguments:** `index`, `amount`, `?replacements...`<br>
 > **Returns:** `None`<br>
-> **Call:** object.splice(index, amount, ?replacements...);
+> **Call:** object.splice(index, amount, ?replacement1 ... replacementX);
 > ```js
 > const { Stew, Soup } = require('stews');
 >
