@@ -6,7 +6,7 @@
 > # pour()
 > **Description:** Converts the stew/soup into a normal array, string, object, map or set depending on what you put in<br>
 > **Arguments:** `?type`, `?joiner`<br>
-> **Aliases:** merge(), fix()<br>
+> **Aliases:** fix()<br>
 > **Returns:** `Dependent`<br>
 > **Call:** object.pour(?type ?joiner);
 > ```js
