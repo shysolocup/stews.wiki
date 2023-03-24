@@ -37,11 +37,13 @@
 >
 > let listMix2 = {"b": "c"};
 >
+> // when pairs are merged into a list they turn into an array
 > let listMix = listMix1.merge(listMix2); // ["a", ["b", "c"]]
 >
 > let pairMix1 = new Stew( {'key1': "value1"} );
 >
 > let pairMix2 = ["value0"];
 >
+> // when lists are merged into a pair the key defaults to the index
 > let pairMix = pairMix1.merge(pairMix2); // {key1: "value1", '0': "value0"}
 > ```
