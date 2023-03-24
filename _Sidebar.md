@@ -20,6 +20,7 @@
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
+> - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
 
 > ### Getting Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
