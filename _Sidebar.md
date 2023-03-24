@@ -36,6 +36,8 @@
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
+> - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
+> - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
 
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
@@ -98,6 +100,8 @@
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
+> - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
+> - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
