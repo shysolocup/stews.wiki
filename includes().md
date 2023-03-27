@@ -4,11 +4,11 @@
 <br>
 
 > # includes()
-> **Description:** Checks if a stew/soup has an entry<br>
-> **Arguments:** `entry`(key)<br>
+> **Description:** Checks if a stew/soup has an entry or multiple entries<br>
+> **Arguments:** `entries...`(key)<br>
 > **Aliases:** has(), contains()<br>
 > **Returns:** `Boolean`<br>
-> **Call:** object.includes(entry)
+> **Call:** object.includes(entry1 ... entryX);
 > ```js
 > const { Stew, Soup } = require('stews');
 >
@@ -19,6 +19,12 @@
 > list.includes("a"); // true
 > list.includes("e"); // false
 >
+> list.includes("e", "a"); // true
+> list.includes("e", "f"); // false
+>
 > pair.includes("key0"); // true
 > pair.includes("key2"); // false
+>
+> pair.includes("key2", "key0"); // true
+> pair.includes("key2", "key3"); // false
 > ```
