@@ -4,7 +4,7 @@
 <br>
 
 > # multiDelete()
-> **Description:** deletes multiple entries<br>
+> **Description:** deletes multiple entries (unfortunately doesn't work with indexes)<br>
 > **Arguments:** `Array`<br>
 > **Aliases:** multiDel(), multiRemove(), multiRem()<br>
 > **Returns:** `Stew/Soup`<br>
