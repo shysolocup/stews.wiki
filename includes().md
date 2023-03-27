@@ -4,7 +4,7 @@
 <br>
 
 > # includes()
-> **Description:** Checks if a stew/soup has an entry or multiple entries<br>
+> **Description:** Checks if a stew/soup has one entry or more entries<br>
 > **Arguments:** `entries...`(key)<br>
 > **Aliases:** has(), contains()<br>
 > **Returns:** `Boolean`<br>
