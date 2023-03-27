@@ -7,6 +7,7 @@
 > **Description:** Sets an entry to a new value<br>
 > **Arguments:** `entry`: index or key, `value`<br>
 > **Returns:** `None`<br>
+> **Aliases:** edit()<br>
 > **Call:** object.set(entry, value);
 > ```js
 > const { Stew, Soup } = require('stews');
