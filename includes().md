@@ -5,10 +5,10 @@
 
 > # includes()
 > **Description:** Checks if a stew/soup has one entry or more entries<br>
-> **Arguments:** `entries...`(key)<br>
+> **Arguments:** `entries... || Array`(key)<br>
 > **Aliases:** has(), contains()<br>
 > **Returns:** `Boolean`<br>
-> **Call:** object.includes(entry1 ... entryX);
+> **Call:** object.includes(entry1 ... entryX || Array);
 > ```js
 > const { Stew, Soup } = require('stews');
 >
