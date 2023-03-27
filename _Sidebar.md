@@ -34,6 +34,7 @@
 > - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
+> - [indexOfValue()](https://github.com/nuttmegg/stews/wiki/indexOfValue())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
@@ -41,6 +42,7 @@
 
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
 > - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
@@ -98,11 +100,13 @@
 > - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
+> - [indexOfValue()](https://github.com/nuttmegg/stews/wiki/indexOfValue())<br>
 > - [entryOf()](https://github.com/nuttmegg/stews/wiki/entryOf())<br>
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
 > - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
+> - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
 > - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
