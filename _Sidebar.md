@@ -22,7 +22,7 @@
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
 
-> ### Getting Information
+> ### Getting Data
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
@@ -40,7 +40,7 @@
 > - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
 > - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
 
-> ### Checking Information
+> ### Checking Data
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
 > - [includesFor()](https://github.com/nuttmegg/stews/wiki/includesFor())<br>
@@ -50,7 +50,7 @@
 > - [isSoup()](https://github.com/nuttmegg/stews/wiki/isSoup())<br>
 > - [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
 
-> ### Adding/Editing information
+> ### Adding/Editing Data
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
@@ -61,7 +61,7 @@
 > - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
 > - [merge()](https://github.com/nuttmegg/stews/wiki/merge())<br>
 
-> ### Removing Information
+> ### Removing Data
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
 > - [multiDelete()](https://github.com/nuttmegg/stews/wiki/multiDelete())<br>
 > - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
