@@ -6,6 +6,7 @@
 > # indexOf
 > **Description:** Finds an index from a given key<br>
 > **Arguments:** `entry`(key)<br>
+> **Aliases:** indexOfKey()<br>
 > **Returns:** `Number`<br>
 > **Call:** object.indexOf(entry)
 > ```js
