@@ -4,11 +4,11 @@
 <br>
 
 > # includesValue()
-> **Description:** Checks if a stew/soup has a value<br>
-> **Arguments:** `entry`(value)<br>
-> **Aliases:** hasValue(), containsValue()<br>
+> **Description:** Checks if a stew/soup has one value or more values<br>
+> **Aliases:** hasValue(), containsValue(), includesValues(), hasValues(), containsValues()<br>
+> **Arguments:** `entry...`(value)<br>
 > **Returns:** `Boolean`<br>
-> **Call:** object.includesValue(entry)
+> **Call:** object.includesValue(entry1 ... entryX)
 > ```js
 > const { Stew, Soup } = require('stews');
 >
@@ -19,6 +19,12 @@
 > list.includesValue("a"); // true
 > list.includesValue("e"); // false
 >
+> list.includesValues("e", "a"); // true
+> list.includesValues("e", "f"); // false
+>
 > pair.includesValue("value0"); // true
 > pair.includesValue("value2"); // false
+>
+> pair.includesValues("value2", "value0"); // true
+> pair.includesValues("value2", "value3"); // false
 > ```
