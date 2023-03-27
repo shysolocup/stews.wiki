@@ -6,9 +6,9 @@
 > # includesValue()
 > **Description:** Checks if a stew/soup has one value or more values<br>
 > **Aliases:** hasValue(), containsValue(), includesValues(), hasValues(), containsValues()<br>
-> **Arguments:** `entry...`(value)<br>
+> **Arguments:** `entry... || Array`(value)<br>
 > **Returns:** `Boolean`<br>
-> **Call:** object.includesValue(entry1 ... entryX)
+> **Call:** object.includesValue(entry1 ... entryX || Array)
 > ```js
 > const { Stew, Soup } = require('stews');
 >
