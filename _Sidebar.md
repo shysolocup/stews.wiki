@@ -31,6 +31,7 @@
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [find()](https://github.com/nuttmegg/stews/wiki/find())<br>
 > - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
@@ -97,6 +98,7 @@
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
+> - [find()](https://github.com/nuttmegg/stews/wiki/find())<br>
 > - [keyOf()](https://github.com/nuttmegg/stews/wiki/keyOf())<br>
 > - [valueOf()](https://github.com/nuttmegg/stews/wiki/valueOf())<br>
 > - [indexOf()](https://github.com/nuttmegg/stews/wiki/indexOf())<br>
