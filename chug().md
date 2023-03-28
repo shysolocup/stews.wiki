@@ -4,7 +4,7 @@
 <br>
 
 > # chug()
-> **Description:** Checks through each entry to see if **ALL** of them meet a requirement. Stricter [swig()](https://github.com/nuttmegg/stews/wiki/swig())<br>
+> **Description:** Checks through each entry to see if **ALL** of them meet a requirement. Stricter [swig()](https://github.com/nuttmegg/stews/wiki/swig()).<br>
 > **Returns:** `Object(key, value, index) || Object(value, index)`, `Boolean`<br>
 > **Aliases:** every()<br>
 > **Calls:** 
