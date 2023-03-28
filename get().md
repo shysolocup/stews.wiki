@@ -6,7 +6,7 @@
 > # get()
 > **Description:** Gets info using a given index or key<br>
 > **Arguments:** `entry`(index or key)<br>
-> **Aliases:** fetch(), find()<br>
+> **Aliases:** fetch()<br>
 > **Returns:** `Value`<br>
 > **Call:** object.get(entry)
 > ```js
