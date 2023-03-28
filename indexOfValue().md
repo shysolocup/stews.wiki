@@ -3,7 +3,7 @@
 </div>
 <br>
 
-> # indexOfValue
+> # indexOfValue()
 > **Description:** Finds an index from a given value<br>
 > **Arguments:** `entry`(value)<br>
 > **Returns:** `Number`<br>
