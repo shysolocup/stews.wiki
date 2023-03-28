@@ -4,7 +4,7 @@
 <br>
 
 > # swig()
-> **Description:** Checks through each entry to see if **ONLY ONE** of them meets a requirement. Less strict [chug()](https://github.com/nuttmegg/stews/wiki/chug())<br>
+> **Description:** Checks through each entry to see if **ONLY ONE** of them meets a requirement. Less strict [chug()](https://github.com/nuttmegg/stews/wiki/chug()).<br>
 > **Returns:** `Object(key, value, index) || Object(value, index)`, `Boolean`<br>
 > **Aliases:** some()<br>
 > **Calls:** 
