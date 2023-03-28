@@ -3,7 +3,7 @@
 </div>
 <br>
 
-> # entryOf
+> # entryOf()
 > **Description:** Finds an entry from a given index or key<br>
 > **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Array`<br>
