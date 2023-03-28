@@ -59,7 +59,6 @@
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
 > - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
 > - [merge()](https://github.com/nuttmegg/stews/wiki/merge())<br>
-> - [copyWithin()](https://github.com/nuttmegg/stews/wiki/copyWithin())<br>
 
 > ### Removing Information
 > - [delete()](https://github.com/nuttmegg/stews/wiki/delete())<br>
