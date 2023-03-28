@@ -4,7 +4,7 @@
 <br>
 
 > # scoop()
-> **Description:** deletes multiple entries (unfortunately doesn't work with indexes)<br>
+> **Description:** deletes multiple entries from keys or indexes<br>
 > **Arguments:** `entry...`(key or index)<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.scoop(entry1 ... entryX);<br>
