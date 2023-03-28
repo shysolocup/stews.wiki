@@ -4,7 +4,7 @@
 <br>
 
 > # swig()
-> **Description:** Lets you go through each entry in a stew/soup but be more specific than includes() or forEach()<br>
+> **Description:** Checks through each entry to see if **ONE** of them meets a requirement. Less strict version of [chug()]<br>
 > **Returns:** `Object(key, value, index) || Object(value, index)`, `Boolean`<br>
 > **Aliases:** some()<br>
 > **Calls:** 
