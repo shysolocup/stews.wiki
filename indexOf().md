@@ -3,7 +3,7 @@
 </div>
 <br>
 
-> # indexOf
+> # indexOf()
 > **Description:** Finds an index from a given key<br>
 > **Arguments:** `entry`(key)<br>
 > **Aliases:** indexOfKey()<br>
