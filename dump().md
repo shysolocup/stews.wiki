@@ -11,8 +11,8 @@
 > ```js
 > const { Stew, Soup } = require('stews');
 >
-> let stew = new Stew( {"key": "value"} ); // Map(1) { 'key' => 'value' }
-> let soup = new Soup( {"key": "value"} ); // {key: 'value'}
+> let stew = new Stew( {"key0": "value0", "key1": "value1"} ); // Map(1) { 'key0' => 'value0', 'key1' => 'value1' }
+> let soup = new Soup( {"key0": "value0", "key1": "value1"} ); // {key0: 'value0', key1: 'value1'}
 >
 > stew.dump("./file.json"); // without indent
 > stew.dump("./file.json", null, 4); // with indent
