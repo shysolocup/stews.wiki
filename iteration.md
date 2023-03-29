@@ -4,7 +4,7 @@
 <br>
 
 > # Iteration
-> **Description:** Lets you iterate through each entry in a stew/soup using for..of
+> **Description:** Lets you iterate through each entry in a stew/soup
 > ```js
 > const { Stew } = require('stews');
 >
