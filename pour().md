@@ -4,7 +4,7 @@
 <br>
 
 > # pour()
-> **Description:** Converts the stew/soup into a normal array, string, object, map or set depending on what you put in<br>
+> **Description:** Converts the stew/soup into a normal array, string, object, map, set, stew, or soup depending on what you put in<br>
 > **Arguments:** `?type`, `?joiner`<br>
 > **Aliases:** fix()<br>
 > **Returns:** `Dependent`<br>
@@ -22,6 +22,8 @@
 > list.pour(Map); // Map(3) { '0' => 1, '1' => 2, '2' => 3 }
 > list.pour(String); // "123"
 > list.pour(String, ','); // "1,2,3"
+> list.pour(Stew); // Stew { insides: Set(3) { 1, 2, 3 }, type: "list" }
+> list.pour(Soup); // Soup { insides: [1, 2, 3], type: "list" }
 >
 > // pairs
 > let pair = new Stew( {"a": 1, "b": 2, "c": 3} ); // Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
@@ -33,4 +35,6 @@
 > pair.pour(Map); // Map(3) { "a" => 1, "b" => 2, "c" => 3 }
 > pair.pour(String); // "abc"
 > pair.pour(String, ','); // "a,b,c"
+> pair.pour(Stew); // Stew { insides: Map(3) { "a" => 1, "b" => 2, "c" => 3 }, type: "pair" }
+> pair.pour(Soup); // Soup { insides: {"a": 1, "b": 2, "c": 3}, type: "pair" }
 > ```
