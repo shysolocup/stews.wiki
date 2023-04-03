@@ -15,7 +15,7 @@
 > let list = new Stew( ["a", "b", "c", "d"] );
 > let pair = new Stew( {"a": 1, "b": 2, "c": 3} );
 >
-> pair = pair.filter( (value, index) => { return value != "a"; }, (value, index) => { console.log(value, index); } ); // a 0
+> list.then( (value, index) => { return value != "a"; }, (value, index) => { console.log(value, index); } ); // a 0
 >
-> pair = pair.filter( (key, value, index) => { return key != "a"; }, (key, value, index) => { console.log(key, value, index); } ); // a 1 0
+> pair.then( (key, value, index) => { return key != "a"; }, (key, value, index) => { console.log(key, value, index); } ); // a 1 0
 > ```
