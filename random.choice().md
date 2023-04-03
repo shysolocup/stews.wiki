@@ -22,6 +22,7 @@
 > random.choice( new Set(["a", "b", "c"]) );
 > random.choice( {key0: "value0", key1: "value1", key2: "value2"} );
 > random.choice( new Map([ ["key0", "value0"], ["key1", "value1"], ["key2", "value2"] ]) );
+> random.choice( "abc" );
 > random.choice( stew );
 > random.choice( soup );
 >
