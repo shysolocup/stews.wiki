@@ -28,10 +28,16 @@
 > random.choice( stew );
 > random.choice( soup );
 >
+> stew.random.choice();
+> soup.random.choice();
+>
 > random.index( ["a", "b", "c"] );
 > random.index( new Set(["a", "b", "c"]) );
 > random.index( {key0: "value0", key1: "value1", key2: "value2"} );
 > random.index( new Map([ ["key0", "value0"], ["key1", "value1"], ["key2", "value2"] ]) );
 > random.index( stew );
 > random.index( soup );
+>
+> stew.random.index();
+> soup.random.index();
 > ```
