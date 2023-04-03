@@ -69,7 +69,9 @@
 > - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [then()](https://github.com/nuttmegg/stews/wiki/then())<br>
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
+> - [filterBy()](https://github.com/nuttmegg/stews/wiki/filterBy())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
@@ -132,7 +134,9 @@
 > - [deleteDupes()](https://github.com/nuttmegg/stews/wiki/deleteDupes())<br>
 > - [pop()](https://github.com/nuttmegg/stews/wiki/pop())<br>
 > - [shift()](https://github.com/nuttmegg/stews/wiki/shift())<br>
+> - [then()](https://github.com/nuttmegg/stews/wiki/then())<br>
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
+> - [filterBy()](https://github.com/nuttmegg/stews/wiki/filterBy())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
