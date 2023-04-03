@@ -5,11 +5,11 @@
 
 > # random.choice()
 > **Description:** returns a random entry in a string, array, object, set, map, stew or soup<br>
-> **Arguments:** `object`<br>
+> **Arguments:** `object`, `?splitter`<br>
 > **Returns:** `entry`<br>
 > **Calls:** 
 > ```js
-> random.choice(object)
+> random.choice(object, ?splitter);
 > object.random.choice();
 > ```
 > ```js
@@ -22,7 +22,8 @@
 > random.choice( new Set(["a", "b", "c"]) );
 > random.choice( {key0: "value0", key1: "value1", key2: "value2"} );
 > random.choice( new Map([ ["key0", "value0"], ["key1", "value1"], ["key2", "value2"] ]) );
-> random.choice( "abc" );
+> random.choice( "abc 123", " " );
+> random.choice( "abc 123" );
 > random.choice( stew );
 > random.choice( soup );
 >
