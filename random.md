@@ -34,5 +34,4 @@
 > random.index( new Map([ ["key0", "value0"], ["key1", "value1"], ["key2", "value2"] ]) );
 > random.index( stew );
 > random.index( soup );
->
 > ```
