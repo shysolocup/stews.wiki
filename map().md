@@ -5,7 +5,7 @@
 
 > # map()
 > **Description:** Lets you go through each entry and edit it<br>
-> **Returns:** `Object(key, value, index) || Object(value, index)`, `Stew/Soup`<br>
+> **Returns:** `Stew/Soup`<br>
 > **Calls:** 
 > - object.map( (key, value, index) => {});
 > - object.map( (value, index) => {});
