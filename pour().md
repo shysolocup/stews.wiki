@@ -16,6 +16,7 @@
 > let list = new Stew( [1, 2, 3] ); // Set(3) {1, 2, 3}
 >
 > list.pour(); // [1, 2, 3]
+> list.pour("default"); // Set(3) { 1, 2, 3 }
 > list.pour(Array); // [1, 2, 3]
 > list.pour(Set); // Set(3) { 1, 2, 3 }
 > list.pour(Object); // { '0': 1, '1': 2, '2': 3 }
@@ -29,6 +30,7 @@
 > let pair = new Stew( {"a": 1, "b": 2, "c": 3} ); // Map(3) { 'a' => 1, 'b' => 2, 'c' => 3 }
 >
 > pair.pour(); // {"a": 1, "b": 2, "c": 3}
+> pair.pour("default"); // Map(3) { "a" => 1, "b" => 2, "c" => 3 }
 > pair.pour(Array); // [ ["a", 1], ["b", 2], ["c", 3] ]
 > pair.pour(Set); // Set(3) { ["a", 1], ["b", 2], ["c", 3] }
 > pair.pour(Object); // {"a": 1, "b": 2, "c": 3}
