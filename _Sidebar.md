@@ -45,6 +45,8 @@
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
+> - [startsWith()](https://github.com/nuttmegg/stews/wiki/startsWith())<br>
+> - [endsWith()](https://github.com/nuttmegg/stews/wiki/endsWith())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
 > - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
@@ -116,6 +118,8 @@
 > - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
+> - [startsWith()](https://github.com/nuttmegg/stews/wiki/startsWith())<br>
+> - [endsWith()](https://github.com/nuttmegg/stews/wiki/endsWith())<br>
 > - [isList()](https://github.com/nuttmegg/stews/wiki/isList())<br>
 > - [isPair()](https://github.com/nuttmegg/stews/wiki/isPair())<br>
 > - [isStew()](https://github.com/nuttmegg/stews/wiki/isStew())<br>
