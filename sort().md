@@ -5,7 +5,7 @@
 
 > # sort()
 > **Description:** Sorts each entry of a stew/soup<br>
-> **Returns:** `a`, `b`, `Stew/Soup`<br>
+> **Returns:** `Stew/Soup`<br>
 > **Calls:** 
 > - object.sort();
 > - object.sort( (a, b) => {} );
@@ -19,4 +19,8 @@
 > list.sort(); // ["a", "b", "c", "d"]
 >
 > pair.sort(); // {"a": 1, "b": 2, "c": 3}
+>
+> list.sort( (a, b) => { return b - a; } ); // ["d", "c", "b", "a"]
+>
+> pair.sort( (a, b) => { return b - a; } ); // {"c": 3, "b": 2, "a": 1}
 > ```
