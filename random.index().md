@@ -12,3 +12,19 @@
 > random.index(object)
 > object.random.index();
 > ```
+> ```js
+> const { Stew, Soup, random } = require('stews');
+>
+> let stew = new Stew( ["a", "b", "c"] );
+> let soup = new Soup( ["a", "b", "c"] );
+>
+> random.index( ["a", "b", "c"] );
+> random.index( new Set(["a", "b", "c"]) );
+> random.index( {key0: "value0", key1: "value1", key2: "value2"} );
+> random.index( new Map([ ["key0", "value0"], ["key1", "value1"], ["key2", "value2"] ]) );
+> random.index( stew );
+> random.index( soup );
+>
+> stew.random.index();
+> soup.random.index();
+> ```
