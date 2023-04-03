@@ -57,6 +57,7 @@
 > ### Adding/Editing Information
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
+> - [append()](https://github.com/nuttmegg/stews/wiki/append())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
 > - [replace()](https://github.com/nuttmegg/stews/wiki/replace())<br>
 > - [replaceAll()](https://github.com/nuttmegg/stews/wiki/replaceAll())<br>
@@ -130,6 +131,7 @@
 > - [chug()](https://github.com/nuttmegg/stews/wiki/chug())<br>
 > - [push()](https://github.com/nuttmegg/stews/wiki/push())<br>
 > - [pull()](https://github.com/nuttmegg/stews/wiki/pull())<br>
+> - [append()](https://github.com/nuttmegg/stews/wiki/append())<br>
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
 > - [replace()](https://github.com/nuttmegg/stews/wiki/replace())<br>
 > - [replaceAll()](https://github.com/nuttmegg/stews/wiki/replaceAll())<br>
