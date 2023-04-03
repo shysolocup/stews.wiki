@@ -4,7 +4,7 @@
 <br>
 
 > # replace()
-> **Description:** replaces **ONE** word or character in a key with another<br>
+> **Description:** replaces **ONE** instance of a word or character in a key with another<br>
 > **Arguments:** `entry`: key, `value`<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.replace(entry, value);
