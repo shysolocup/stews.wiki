@@ -5,7 +5,7 @@
 
 > # filter()
 > **Description:** goes through each entry to check and filter out given information<br>
-> **Returns:** `Object(key, value, index) || Object(value, index)`, `Stew/Soup`<br>
+> **Returns:** `Stew/Soup`<br>
 > **Calls:** 
 > - object.filter( (key, value, index) => {});
 > - object.filter( (value, index) => {});
