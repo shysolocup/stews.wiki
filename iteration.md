@@ -11,13 +11,13 @@
 > let list = new Stew( ["a", "b", "c", "c"] );
 > let pair = new Stew( {key0: "value0", key1: "value1", key2: "value2"} );
 >
-> let [ listA, listB, listC, listD ] = list; // ["a", 0] ["b", 1] ["c", 2] ["d", 3]
-> let [ pair0, pair1, pair2 ] = pair; // ["key0", "value0", 0] ["key1", "value1", 1] ["key2", "value2", 2]
+> let [ listA, listB, listC, listD ] = list; // a b c d
+> let [ pair0, pair1, pair2 ] = pair; // ["key0", "value0"] ["key1", "value1"] ["key2", "value2"]
 >
-> for ( [value, index] of list) {
->    console.log(value, index);
+> for ( value of list) {
+>    console.log(value);
 > }
 >
-> for ( [key, value, index] of pair) {
->    console.log(key, value, index);
+> for ( [key, value] of pair) {
+>    console.log(key, value);
 > }
