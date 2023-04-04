@@ -14,9 +14,11 @@
 > let list = new Stew( ["a", "b", "c", "d"] );
 > let pair = new Stew( {"a": 0, "b": 1, "c": 2, "d": 3} );
 >
+>
 > // normal method
 > list.scoop(0, "c", 3); // ["b"]
 > pair.scoop([0, "c", 3]); // {"b": 1}
+>
 >
 > // function method
 > list.scoop( (value, index) => {
