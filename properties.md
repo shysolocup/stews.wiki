@@ -14,4 +14,6 @@
 > object.props.descriptors; // returns an object with all of the data for the stuff including functions
 >
 > object.props.methods; // returns an object with all of the functions
+>
+> object.props.info; // returns an object with the insides, type, splitter, length, keys, values, entries and constructor
 > ```
