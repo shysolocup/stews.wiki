@@ -4,7 +4,7 @@
 <br>
 
 > # scoop()
-> **Description:** deletes multiple entries from keys or indexes because you can't do it with normal means *js jank moment*<br>
+> **Description:** deletes multiple entries from keys or indexes because you can't do it with normal means *js jank*<br>
 > **Arguments:** `entry... || Function || Array`(key or index)<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.scoop(entry1 ... entryX || Function || Array);<br>
