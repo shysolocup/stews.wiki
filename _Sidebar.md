@@ -31,7 +31,6 @@
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [join()](https://github.com/nuttmegg/stews/wiki/join())<br>
 > - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
-> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
@@ -44,6 +43,7 @@
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
 > - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
+> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
@@ -112,7 +112,6 @@
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
 > - [join()](https://github.com/nuttmegg/stews/wiki/join())<br>
 > - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
-> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
@@ -125,6 +124,7 @@
 > - [forEach()](https://github.com/nuttmegg/stews/wiki/forEach())<br>
 > - [flat()](https://github.com/nuttmegg/stews/wiki/flat())<br>
 > - [flatMap()](https://github.com/nuttmegg/stews/wiki/flatMap())<br>
+> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
 > - [startsWith()](https://github.com/nuttmegg/stews/wiki/startsWith())<br>
