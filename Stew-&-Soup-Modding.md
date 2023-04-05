@@ -16,7 +16,8 @@
 > > ## function
 > > **Description:** Used to make new stew and soup functions easily<br>
 > > **Arguments:** `name`, `Function`<br>
-> > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`
+> > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`<br>
+> > **Aliases:** Function
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
@@ -41,7 +42,7 @@
 > > **Description:** Used to make new stew and soup properties easily<br>
 > > **Arguments:** `name`, `value`<br>
 > > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
-> > **Aliases:** prop<br>
+> > **Aliases:** Property, prop, Prop<br>
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
