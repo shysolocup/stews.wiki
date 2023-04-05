@@ -21,6 +21,7 @@
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
+> - [modding](https://github.com/nuttmegg/stews/wiki/modding)<br>
 
 > ### Getting/Using Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
@@ -105,6 +106,7 @@
 > - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
 > - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [modding](https://github.com/nuttmegg/stews/wiki/modding)<br>
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [find()](https://github.com/nuttmegg/stews/wiki/find())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
