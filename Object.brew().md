@@ -14,6 +14,7 @@
 > let array = [1, 2, 3, 4];
 > let string = "abc 123";
 > let object = { "key": "value" };
+> let number = 1234;
 >
 > array.brew(); 			// Soup { insides: [1, 2, 3, 4], type: 'list' }
 > array.brew(Soup); 		// Soup { insides: [1, 2, 3, 4], type: 'list' }
@@ -28,4 +29,8 @@
 > object.brew(); 			// Soup { insides: {"key": "value"}, type: 'pair' }
 > object.brew(Soup); 		// Soup { insides: {"key": "value"}, type: 'pair' }
 > object.brew(Stew); 		// Stew { insides: Map(1) { "key" => "value" }, type: 'pair' }
+>
+> number.brew(); 			// Soup { insides: [1, 2, 3, 4], type: 'list' }
+> number.brew(Soup); 		// Soup { insides: [1, 2, 3, 4], type: 'list' }
+> number.brew(Stew); 		// Soup { insides: Set(4) { 1, 2, 3, 4 }, type: 'list' }
 > ```
