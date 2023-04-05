@@ -4,9 +4,10 @@
 <br>
 
 > # Stew & Soup Modding
-> **Description:** Stews and soups have two built in ways that you can mod it to create your own methods:<br>
+> **Description:** Stews and soups have three ways that you can mod them to create your own methods:<br>
 > - function
 > - property
+> - prototype
 >
 > look below to see how they work and how to use them
 >
@@ -19,11 +20,11 @@
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
-> > new Soup.function("multiPush", (/**/) => {
+> > new Stew.function("multiPush", (/**/) => {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > >
-> > new Stew.function("multiPush", (/**/) => {
+> > new Soup.function("multiPush", (/**/) => {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > > 
@@ -58,4 +59,26 @@
 > >
 > > console.log(soup.prop1); // "this is a new soup prop"
 > > console.log(soup.prop2); // 3
+> > ```
+>
+> <br>
+>
+> > ## prototype
+> > **Description:** Not recommended but the usual way that things are made in javascript<br>
+> > ```js
+> > const { Stew, Soup } = require('stews');
+> >
+> > Stew.prototype.multiPush = function(/**/) {
+> >     Array.from(arguments).forEach( (value) => { this.push(value); });
+> > };
+> >
+> > Soup.prototype.multiPush = function(/**/) {
+> >     Array.from(arguments).forEach( (value) => { this.push(value); });
+> > };
+> > 
+> > let stew = new Stew( [1, 2] );
+> > let soup = new Soup( [1, 2] );
+> > 
+> > stew.multiPush(3, 4); // [1, 2, 3, 4]
+> > soup.multiPush(3, 4); // [1, 2, 3, 4]
 > > ```
