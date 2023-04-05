@@ -22,13 +22,16 @@
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
 
-> ### Getting Information
+> ### Getting/Using Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
 > - [find()](https://github.com/nuttmegg/stews/wiki/find())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
+> - [join()](https://github.com/nuttmegg/stews/wiki/join())<br>
+> - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
+> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
@@ -107,6 +110,9 @@
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
 > - [pour()](https://github.com/nuttmegg/stews/wiki/pour())<br>
 > - [length](https://github.com/nuttmegg/stews/wiki/length)<br>
+> - [join()](https://github.com/nuttmegg/stews/wiki/join())<br>
+> - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
+> - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
 > - [keys](https://github.com/nuttmegg/stews/wiki/keys)<br>
 > - [values](https://github.com/nuttmegg/stews/wiki/values)<br>
 > - [entries](https://github.com/nuttmegg/stews/wiki/entries)<br>
