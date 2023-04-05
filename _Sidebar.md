@@ -21,7 +21,7 @@
 > - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
-> - [modding](https://github.com/nuttmegg/stews/wiki/modding)<br>
+> - [modding](https://github.com/nuttmegg/stews/wiki/Stew-&-Soup-Modding)<br>
 
 > ### Getting/Using Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
