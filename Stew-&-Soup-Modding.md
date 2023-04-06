@@ -17,7 +17,7 @@
 > > **Description:** Used to make new stew and soup functions easily<br>
 > > **Arguments:** `name`, `Function`<br>
 > > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`<br>
-> > **Aliases:** function
+> > **Aliases:** function, Func, func
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
