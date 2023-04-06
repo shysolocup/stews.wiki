@@ -5,27 +5,27 @@
 
 > # Stew & Soup Modding
 > **Description:** Stews and soups have three ways that you can mod them to create your own methods:<br>
-> - function
-> - property
+> - Function
+> - Property
 > - prototype
 >
 > look below to see how they work and how to use them
 >
 > <br>
 >
-> > ## function
+> > ## Function
 > > **Description:** Used to make new stew and soup functions easily<br>
 > > **Arguments:** `name`, `Function`<br>
 > > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`<br>
-> > **Aliases:** Function
+> > **Aliases:** function
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
-> > new Stew.function("multiPush", (/**/) => {
+> > new Stew.Function("multiPush", (/**/) => {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > >
-> > new Soup.function("multiPush", (/**/) => {
+> > new Soup.Function("multiPush", (/**/) => {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > > 
@@ -38,19 +38,19 @@
 >
 > <br>
 >
-> > ## property
+> > ## Property
 > > **Description:** Used to make new stew and soup properties easily<br>
 > > **Arguments:** `name`, `value`<br>
 > > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
-> > **Aliases:** Property, prop, Prop<br>
+> > **Aliases:** property, prop, Prop<br>
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
-> > new Stew.property("prop1", "this is a new stew prop");
-> > new Soup.property("prop1", "this is a new soup prop");
+> > new Stew.Property("prop1", "this is a new stew prop");
+> > new Soup.Property("prop1", "this is a new soup prop");
 > >
-> > new Stew.property("prop2", () => { return this.length; });
-> > new Soup.property("prop2", () => { return this.length; });
+> > new Stew.Property("prop2", () => { return this.length; });
+> > new Soup.Property("prop2", () => { return this.length; });
 > >
 > > let stew = new Stew( ["a", "b", "c"] );
 > > let soup = new Soup( ["a", "b", "c"] );
