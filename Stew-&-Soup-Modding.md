@@ -40,7 +40,8 @@
 >
 > > ## Property
 > > **Description:** Used to make new stew and soup properties easily<br>
-> > **Arguments:** `name`, `value`<br>
+> > **Arguments:** `name`, `value`, `attributes`<br>
+> > **Attributes:** { set:`Function`, enumerable:`Boolean`, configurable:`Boolean` }<br>
 > > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
 > > **Aliases:** property, prop, Prop<br>
 > > ```js
