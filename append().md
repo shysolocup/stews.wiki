@@ -7,7 +7,8 @@
 > **Description:** Adds an entry at a given index in a stew/soup<br>
 > **Arguments:** `index`, `key`, `?value`<br>
 > **Returns:** `None`<br>
-> **Call:** object.append(index, key, ?value);
+> **Aliases:** insert()<br>
+> **Call:** object.append(index, key, ?value);<br>
 > ```js
 > const { Stew, Soup } = require('stews');
 >
