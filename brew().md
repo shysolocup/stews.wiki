@@ -3,8 +3,8 @@
 </div>
 <br>
 
-> # Object.brew()
-> **Description:** Another way to create a stew from another variable [more info here](https://github.com/nuttmegg/stews/wiki/Stew)<br>
+> # brew()
+> **Description:** Another way to create a stew or soup using another data type<br>
 > **Arguments:** `?type`, `?splitter`<br>
 > **Returns:** `[class Stew/Soup]`<br>
 > **Call:** Object.brew(?type, ?splitter)
