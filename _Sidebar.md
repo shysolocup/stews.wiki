@@ -11,7 +11,7 @@
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
 > - [from()](https://github.com/nuttmegg/stews/wiki/from())<br>
-> - [fromEntries()](https://github.com/nuttmegg/stews/wiki/Stew.fromEntries())<br>
+> - [fromEntries()](https://github.com/nuttmegg/stews/wiki/fromEntries())<br>
 > - [brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
 > - [parse()](https://github.com/nuttmegg/stews/wiki/Stew.parse())<br>
 > - [prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
