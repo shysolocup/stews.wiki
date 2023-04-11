@@ -17,7 +17,7 @@
 > - [prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
-> - [modding](https://github.com/nuttmegg/stews/wiki/Stew-&-Soup-Modding)<br>
+> - [modding](https://github.com/nuttmegg/stews/modding)<br>
 
 > ### Getting/Using Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
