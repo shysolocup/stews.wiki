@@ -4,7 +4,7 @@
 <br>
 
 > # parse()
-> **Description:** Automatically parses a JSON string into a stew or soup<br>
+> **Description:** Parses an object or array from a string<br>
 > **Arguments:** `String`<br>
 > **Returns:** `[class Stew/Soup]`<br>
 > **Calls:** 
@@ -13,9 +13,12 @@
 > ```js
 > const { Stew, Soup } = require('stews');
 >
-> let json = JSON.stringify( {"key0": "value0", "key1": "value1"} ); // "{"key0":"value0","key1":"value1"}"
+> let list = '["a","b","c","d"]';
+> let pair = '{"key0":"value0","key1":"value1"}';
 >
-> Stew.parse(json); // Stew { insides: Map(2) { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
+> Stew.parse(list); // Stew { insides: Set(4) { "a", "b", "c", "d" }, type: "list" }
+> Soup.parse(list); // Soup { insides: ["a", "b", "c", "d"], type: "list" }
 >
-> Soup.parse(json); // Stew { insides: { key0: 'value0', key1: 'value1'}, type: "pair" }
+> Stew.parse(pair); // Stew { insides: Map(2) { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
+> Soup.parse(pair); // Stew { insides: { key0: 'value0', key1: 'value1'}, type: "pair" }
 > ```
