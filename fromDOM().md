@@ -28,6 +28,7 @@
 >
 >				stew.style.color = "red";
 > 			soup.style.color = "red";
+>
 > 		</script>
 > 	</body>
 > </html>
