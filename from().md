@@ -3,13 +3,15 @@
 </div>
 <br>
 
-> # Stew.from()
-> **Description:** Another way to create a stew from another variable [more info here](https://github.com/nuttmegg/stews/wiki/Stew)<br>
+> # from()
+> **Description:** Another way to create a stew or soup from another variable<br>
 > **Arguments:** `object`, `?splitter`<br>
-> **Returns:** `[class Stew]`<br>
-> **Call:** Stew.from(object, ?splitter);
+> **Returns:** `[class Stew/Soup]`<br>
+> **Calls:** 
+> - Stew.from(object, ?splitter);
+> - Soup.from(object, ?splitter);
 > ```js
-> const { Stew } = require('stews');
+> const { Stew, Soup } = require('stews');
 >
 > let array = [1, 2, 3, 4];
 > let string = "abc 123";
@@ -17,9 +19,13 @@
 >
 >
 > Stew.from(array); 		// Set(4) { 1, 2, 3, 4 }
+> Soup.from(array); 		// [1, 2, 3, 4]
 >
 > Stew.from(string); 		// Set(7) { "a", "b", "c", " ", "1", "2", "3" }
 > Stew.from(string, ' '); 	// Set(2) { "abc", "123" }
+> Soup.from(string); 		// ["a", "b", "c", " ", "1", "2", "3"]
+> Soup.from(string, ' '); 	// ["abc", "123"]
 >
 > Stew.from(object);		// Map(1) { 'key' => "value" }
+> Soup.from(object);		// [key: "value"]
 > ```
