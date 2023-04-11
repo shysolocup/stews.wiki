@@ -3,7 +3,7 @@
 </div>
 <br>
 
-> # Stew & Soup Modding
+> # modding
 > **Description:** Stews and soups have three ways that you can mod them to create your own methods:<br>
 > - Function
 > - Property
