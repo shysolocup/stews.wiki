@@ -9,7 +9,7 @@
 > **Returns:** `[class Stew/Soup]`<br>
 > **Call:** Object.brew(?type, ?splitter)
 > ```js
-> const { Stew } = require('stews');
+> const { Stew, Soup } = require('stews');
 >
 > let array = [1, 2, 3, 4];
 > let string = "abc 123";
