@@ -9,16 +9,12 @@
 
 > ### Basic Stuff
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
-> - [Stew.from()](https://github.com/nuttmegg/stews/wiki/Stew.from())<br>
-> - [Stew.fromEntries()](https://github.com/nuttmegg/stews/wiki/Stew.fromEntries())<br>
-> - [Stew.parse()](https://github.com/nuttmegg/stews/wiki/Stew.parse())<br>
-> - [Stew.prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
-> - [Soup.from()](https://github.com/nuttmegg/stews/wiki/Soup.from())<br>
-> - [Soup.fromEntries()](https://github.com/nuttmegg/stews/wiki/Soup.fromEntries())<br>
-> - [Soup.parse()](https://github.com/nuttmegg/stews/wiki/Soup.parse())<br>
-> - [Soup.prototype](https://github.com/nuttmegg/stews/wiki/Soup.prototype)<br>
-> - [Object.brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [from()](https://github.com/nuttmegg/stews/wiki/from())<br>
+> - [fromEntries()](https://github.com/nuttmegg/stews/wiki/Stew.fromEntries())<br>
+> - [brew()](https://github.com/nuttmegg/stews/wiki/Object.brew())<br>
+> - [parse()](https://github.com/nuttmegg/stews/wiki/Stew.parse())<br>
+> - [prototype](https://github.com/nuttmegg/stews/wiki/Stew.prototype)<br>
 > - [properties](https://github.com/nuttmegg/stews/wiki/properties)<br>
 > - [iteration](https://github.com/nuttmegg/stews/wiki/iteration)<br>
 > - [modding](https://github.com/nuttmegg/stews/wiki/Stew-&-Soup-Modding)<br>
