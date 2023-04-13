@@ -5,11 +5,15 @@
 
 > # fromDOM()
 > **Description:** Lets you get all of the stuff in an HTML DOM element<br>
-> **Arguments:** `HTML Element`<br>
+> **Arguments:** `HTML Element`, `?every`<br>
+> - Every is false by default
+> - If true it gets every possible attribute
+> - If false it gets only the ones that are already in the element
+>
 > **Returns:** `[class Stew/Soup]`<br>
 > **Calls:** 
-> - Stew.fromDOM(Element);
-> - Soup.fromDOM(Element);
+> - Stew.fromDOM(Element, ?every);
+> - Soup.fromDOM(Element, ?every);
 > ```html
 > <!DOCTYPE html>
 > <html>
