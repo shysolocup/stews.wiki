@@ -6,7 +6,7 @@
 > # find()
 > **Description:** Finds all indexes including something<br>
 > **Arguments:** `entry`(word or Function), `?exact`<br>
-> **Aliases:** findIndexes(), findIndexesOf(), indexesOf(), findAll()<br>
+> **Aliases:** findIndexes(), findIndexesOf(), allIndexesOf(), indexesOf(), findAll()<br>
 > **Returns:** `Array`<br>
 > **Calls:** 
 > - object.find(entry, ?exact)
