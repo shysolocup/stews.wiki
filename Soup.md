@@ -23,7 +23,7 @@
 > new Soup( "abc 123", ' ' ); 			// Soup { insides: ['abc', '123'], type: 'list' }
 >
 > // number
-> new Soup( 1234 ) // Soup[ { insides: [1, 2, 3, 4], type: 'list' }
+> new Soup( 1234 ); 				// Soup { insides: [1, 2, 3, 4], type: 'list' }
 >
 > // pair
 > new Soup( {"key": "value"} ); 			// Soup { insides: {key: 'value'}, type: 'pair' }
