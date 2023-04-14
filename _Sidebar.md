@@ -10,6 +10,9 @@
 > ### Basic Stuff
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
+> - [insides](https://github.com/nuttmegg/stews/wiki/insides)<br>
+> - [type](https://github.com/nuttmegg/stews/wiki/type)<br>
+> - [vary()](https://github.com/nuttmegg/stews/wiki/vary())<br>
 > - [from()](https://github.com/nuttmegg/stews/wiki/from())<br>
 > - [fromDOM()](https://github.com/nuttmegg/stews/wiki/fromDOM())<br>
 > - [fromEntries()](https://github.com/nuttmegg/stews/wiki/fromEntries())<br>
@@ -94,6 +97,9 @@
 > ### All Methods
 > - [Stew](https://github.com/nuttmegg/stews/wiki/Stew)<br>
 > - [Soup](https://github.com/nuttmegg/stews/wiki/Soup)<br>
+> - [insides](https://github.com/nuttmegg/stews/wiki/insides)<br>
+> - [type](https://github.com/nuttmegg/stews/wiki/type)<br>
+> - [vary()](https://github.com/nuttmegg/stews/wiki/vary())<br>
 > - [from()](https://github.com/nuttmegg/stews/wiki/from())<br>
 > - [fromDOM()](https://github.com/nuttmegg/stews/wiki/fromDOM())<br>
 > - [fromEntries()](https://github.com/nuttmegg/stews/wiki/fromEntries())<br>
