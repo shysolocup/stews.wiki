@@ -7,7 +7,7 @@
 > **Description:** Adds an entry to the front of the stew/soup<br>
 > **Arguments:** `entry`, `?value`<br>
 > **Returns:** `None`<br>
-> **Aliases:** unshift()<br>
+> **Aliases:** unshift(), push_front()<br>
 > **Call:** object.pull(entry, ?value);
 > ```js
 > const { Stew, Soup } = require('stews');
