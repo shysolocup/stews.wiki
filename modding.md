@@ -15,17 +15,18 @@
 >
 > > ## Function
 > > **Description:** Used to make new stew and soup functions easily<br>
+> > ***Note:** because of a bug with javascript you can't use [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) with arrow functions so I suggest not using them*<br>
 > > **Arguments:** `name`, `Function`<br>
 > > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`<br>
 > > **Aliases:** function, Func, func
 > > ```js
 > > const { Stew, Soup } = require('stews');
 > >
-> > new Stew.Function("multiPush", (/**/) => {
+> > new Stew.Function("multiPush", function(/**/) {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > >
-> > new Soup.Function("multiPush", (/**/) => {
+> > new Soup.Function("multiPush", function(/**/) {
 > >     Array.from(arguments).forEach( (value) => { this.push(value); });
 > > });
 > > 
@@ -40,6 +41,7 @@
 >
 > > ## Property
 > > **Description:** Used to make new stew and soup properties easily<br>
+> > ***Note:** because of a bug with javascript you can't use [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) with arrow functions so I suggest not using them*<br>
 > > **Arguments:** `name`, `value`, `attributes`<br>
 > > **Attributes:** { set:Function, enumerable:Boolean, configurable:Boolean }<br>
 > > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
@@ -50,8 +52,8 @@
 > > new Stew.Property("prop1", "this is a new stew prop");
 > > new Soup.Property("prop1", "this is a new soup prop");
 > >
-> > new Stew.Property("prop2", () => { return this.length; });
-> > new Soup.Property("prop2", () => { return this.length; });
+> > new Stew.Property("prop2", function() { return this.length; });
+> > new Soup.Property("prop2", function() { return this.length; });
 > >
 > > let stew = new Stew( ["a", "b", "c"] );
 > > let soup = new Soup( ["a", "b", "c"] );
