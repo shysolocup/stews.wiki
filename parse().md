@@ -20,5 +20,5 @@
 > Soup.parse(list); // Soup { insides: ["a", "b", "c", "d"], type: "list" }
 >
 > Stew.parse(pair); // Stew { insides: Map(2) { 'key0' => 'value0', 'key1' => 'value1'}, type: "pair" }
-> Soup.parse(pair); // Stew { insides: { key0: 'value0', key1: 'value1'}, type: "pair" }
+> Soup.parse(pair); // Soup { insides: { key0: 'value0', key1: 'value1'}, type: "pair" }
 > ```
