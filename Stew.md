@@ -23,7 +23,7 @@
 > new Stew( "abc 123", ' ' ); 			// Stew { insides: Set(2) { 'abc', '123' }, type: 'list' }
 >
 > // number
-> new Stew( 1234 ); // Stew { insides: Set(4) { 1, 2, 3, 4 }, type: 'list' }
+> new Stew( 1234 ); 				// Stew { insides: Set(4) { 1, 2, 3, 4 }, type: 'list' }
 >
 > // pair
 > new Stew( {"key": "value"} ); 			// Stew { insides: Map(1) { 'key' => 'value' }, type: 'pair' }
