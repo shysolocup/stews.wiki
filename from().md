@@ -16,6 +16,7 @@
 > let array = [1, 2, 3, 4];
 > let string = "abc 123";
 > let object = { "key": "value" };
+> let number = 1234;
 >
 >
 > Stew.from(array); 		// Set(4) { 1, 2, 3, 4 }
@@ -28,4 +29,7 @@
 >
 > Stew.from(object);		// Map(1) { 'key' => "value" }
 > Soup.from(object);		// [key: "value"]
+>
+> Stew.from(number); 		// Set(4) { 1, 2, 3, 4 }
+> Soup.from(number); 		// [1, 2, 3, 4]
 > ```
