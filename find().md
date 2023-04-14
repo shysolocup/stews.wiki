@@ -7,6 +7,9 @@
 > **Description:** Finds all indexes including something<br>
 > **Arguments:** `entry`(word or Function), `?exact`<br>
 > **Aliases:** findIndexes(), findIndexesOf(), allIndexesOf(), indexesOf(), findAll()<br>
+> - findIndexes(), findIndexesOf(), allIndexesOf(), and indexesOf() have exact as true by default
+> - find() and findAll() have exact false by default
+>
 > **Returns:** `Array`<br>
 > **Calls:** 
 > - object.find(entry, ?exact)
