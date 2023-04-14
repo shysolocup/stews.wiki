@@ -4,7 +4,7 @@
 <br>
 
 > # modding
-> **Description:** Stews and soups have three ways that you can mod them to create your own methods:<br>
+> **Description:** Stews and soups have a few main ways that you can mod them to create your own methods:<br>
 > - Function
 > - Property
 > - prototype
