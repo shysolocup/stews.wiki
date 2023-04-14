@@ -15,5 +15,5 @@
 >
 > object.props.methods; // returns an object with all of the functions
 >
-> object.props.info; // returns an object with the insides, type, splitter, length, keys, values, entries and constructor
+> object.props.info; // returns an object with the primary info (insides, type, length, keys, etc)
 > ```
