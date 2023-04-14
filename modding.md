@@ -43,7 +43,10 @@
 > > **Description:** Used to make new stew and soup properties easily<br>
 > > ***Note:** because of a bug with javascript you can't use [this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) with arrow functions so I suggest not using them*<br>
 > > **Arguments:** `name`, `value`, `attributes`<br>
-> > **Attributes:** { set:Function, enumerable:Boolean, configurable:Boolean }<br>
+> > **Attributes:** { set:Function, enumerable:Boolean, configurable:Boolean, primary:Boolean }<br>
+> > - **Set:** Set lets you change what happens when someone tries to set the value of the property
+> > - **Primary:** If primary is true it will show up on properties.info and at the top of properties.methods<br>
+> >
 > > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
 > > **Aliases:** property, prop, Prop<br>
 > > ```js
