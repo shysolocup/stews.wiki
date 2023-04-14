@@ -7,7 +7,7 @@
 > **Description:** Adds an entry to the back of the stew/soup<br>
 > **Arguments:** `entry`, `?value`<br>
 > **Returns:** `None`<br>
-> **Aliases:** add()<br>
+> **Aliases:** add(), push_back()<br>
 > **Call:** object.push(entry, ?value);
 > ```js
 > const { Stew, Soup } = require('stews');
