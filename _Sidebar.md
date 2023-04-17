@@ -87,6 +87,7 @@
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [filterBy()](https://github.com/nuttmegg/stews/wiki/filterBy())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
+> - [split()](https://github.com/nuttmegg/stews/wiki/split())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
 
@@ -168,6 +169,7 @@
 > - [filter()](https://github.com/nuttmegg/stews/wiki/filter())<br>
 > - [filterBy()](https://github.com/nuttmegg/stews/wiki/filterBy())<br>
 > - [clear()](https://github.com/nuttmegg/stews/wiki/clear())<br>
+> - [split()](https://github.com/nuttmegg/stews/wiki/split())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
 > - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
