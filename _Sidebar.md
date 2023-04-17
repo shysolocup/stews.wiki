@@ -69,6 +69,8 @@
 > - [toLowerCase()](https://github.com/nuttmegg/stews/wiki/toLowerCase())<br>
 > - [toUpperCase()](https://github.com/nuttmegg/stews/wiki/toUpperCase())<br>
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
+> - [mapKey()](https://github.com/nuttmegg/stews/wiki/mapKey())<br>
+> - [mapEntry()](https://github.com/nuttmegg/stews/wiki/mapEntry())<br>
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
@@ -150,6 +152,8 @@
 > - [toLowerCase()](https://github.com/nuttmegg/stews/wiki/toLowerCase())<br>
 > - [toUpperCase()](https://github.com/nuttmegg/stews/wiki/toUpperCase())<br>
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
+> - [mapKey()](https://github.com/nuttmegg/stews/wiki/mapKey())<br>
+> - [mapEntry()](https://github.com/nuttmegg/stews/wiki/mapEntry())<br>
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
