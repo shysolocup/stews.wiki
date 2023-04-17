@@ -4,7 +4,7 @@
 <br>
 
 > # split()
-> **Description:** separates at a character in a string<br>
+> **Description:** separates at a character in a value if it's a string<br>
 > **Arguments:** `...?separators || Array`<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.split(...?separators || Array);
