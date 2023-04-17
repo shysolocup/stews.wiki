@@ -91,6 +91,8 @@
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
 
+> ### Bowls
+
 > ### Random
 > - [random](https://github.com/nuttmegg/stews/wiki/random)<br>
 > - [random.int()](https://github.com/nuttmegg/stews/wiki/random.int())<br>
