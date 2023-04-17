@@ -4,7 +4,7 @@
 <br>
 
 > # mapKey()
-> **Description:** Lets you go through each entry and edit it's key<br>
+> **Description:** Lets you go through each entry and edit its key<br>
 > **Returns:** `Stew/Soup`<br>
 > **Calls:** 
 > - object.mapKey( (key, value, index) => {});
