@@ -4,8 +4,9 @@
 <br>
 
 > # map()
-> **Description:** Lets you go through each entry and edit it<br>
+> **Description:** Lets you go through each entry and edit its value<br>
 > **Returns:** `Stew/Soup`<br>
+> **Aliases:** mapValue()<br>
 > **Calls:** 
 > - object.map( (key, value, index) => {});
 > - object.map( (value, index) => {});
