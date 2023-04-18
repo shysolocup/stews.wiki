@@ -4,7 +4,7 @@
 <br>
 
 > # take()
-> **Description:** Removes a stew/soup from the bowl's contents<br>
+> **Description:** Removes a stew/soup from the bowl's [contents](https://github.com/nuttmegg/stews/wiki/contents)<br>
 > **Arguments:** `...indexes`<br>
 > **Call:** object.take(index1 ... indexX)
 > ```js
