@@ -46,6 +46,7 @@
 > - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
 > - [toString()](https://github.com/nuttmegg/stews/wiki/toString())<br>
 > - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
+> - [copy()](https://github.com/nuttmegg/stews/wiki/copy())<br>
 
 > ### Checking Information
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
@@ -136,6 +137,7 @@
 > - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
 > - [toString()](https://github.com/nuttmegg/stews/wiki/toString())<br>
 > - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
+> - [copy()](https://github.com/nuttmegg/stews/wiki/copy())<br>
 > - [includes()](https://github.com/nuttmegg/stews/wiki/includes())<br>
 > - [includesValue()](https://github.com/nuttmegg/stews/wiki/includesValue())<br>
 > - [startsWith()](https://github.com/nuttmegg/stews/wiki/startsWith())<br>
