@@ -19,7 +19,7 @@
 >
 > bowl.content; // [ [Stew], [Soup], [Stew], [Soup] ]
 > 
-> bowl.take(1, 3); // remove the content at index 1 and 3
+> bowl.take(1, 3); // remove the contents at indexes 1 and 3
 >
 > bowl.content; // [ [Stew], [Stew] ]
 > ```
