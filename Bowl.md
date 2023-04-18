@@ -21,5 +21,5 @@
 >
 >
 > let bowl = new Bowl(list1, list2, list3, pair1, pair2, pair3); 
-> // Bowl { contents: Soup { [ [Stew], [Soup], [Soup], [Stew], [Soup], [Soup] ] }, type: 'list' }
+> // Bowl { contents: Soup { [ [Stew], [Soup], [Soup], [Stew], [Soup], [Soup] ], type: 'list' } }
 > ```
