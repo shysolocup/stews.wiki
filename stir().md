@@ -4,7 +4,7 @@
 <br>
 
 > # stir()
-> **Description:** Merges the contents of a bowl into the bowl's head<br>
+> **Description:** Merges the contents of a bowl into its [head](https://github.com/nuttmegg/stews/wiki/head)<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.stir()
 > ```js
