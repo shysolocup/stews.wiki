@@ -15,12 +15,12 @@
 >
 > let bowl = new Bowl(list1, list2);
 >
-> bowl.depth; // 2
+> bowl.contents; // [ [Stew], [Soup] ]
 > 
 > let list3 = new Stew( ["e", "f"] );
 > let list4 = new Soup( ["g", "h"] );
 >
 > bowl.put(list3, list4);
 >
-> bowl.depth; // 4
+> bowl.contents; // [ [Stew], [Soup], [Stew], [Soup] ]
 > ```
