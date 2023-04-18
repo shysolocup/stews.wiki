@@ -4,7 +4,7 @@
 <br>
 
 > # put()
-> **Description:** Adds a new stew/soup into the bowl's contents<br>
+> **Description:** Adds a new stew/soup into the bowl's [contents](https://github.com/nuttmegg/stews/wiki/contents)<br>
 > **Arguments:** `...contents`<br>
 > **Call:** object.put(content1 ... contentX)
 > ```js
