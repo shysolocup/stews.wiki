@@ -20,6 +20,6 @@
 > let pair3 = new Soup( {"key2": "value2"} );
 >
 >
-> let bowl = new Bowl(list1, list2, list3, pair1, pair2); 
-> // it's long so I won't type it all it's a bowl with all of them in it
+> let bowl = new Bowl(list1, list2, list3, pair1, pair2, pair3); 
+> // Bowl { contents: Soup { [ [Stew], [Soup], [Soup], [Stew], [Soup], [Soup] ] }, type: 'list' }
 > ```
