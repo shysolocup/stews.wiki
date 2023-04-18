@@ -97,7 +97,7 @@
 > - [content](https://github.com/nuttmegg/stews/wiki/content)<br>
 > - [head](https://github.com/nuttmegg/stews/wiki/head)<br>
 > - [depth](https://github.com/nuttmegg/stews/wiki/depth)<br>
-> - [fork()](https://github.com/nuttmegg/stews/wiki/fork())<br>
+> - [grab()](https://github.com/nuttmegg/stews/wiki/grab())<br>
 > - [put()](https://github.com/nuttmegg/stews/wiki/put())<br>
 > - [take()](https://github.com/nuttmegg/stews/wiki/take())<br>
 > - [stir()](https://github.com/nuttmegg/stews/wiki/stir())<br>
