@@ -4,7 +4,7 @@
 <br>
 
 > # head
-> **Description:** The first entry in the contents and what dictates what some functions return, essentially the main entry<br>
+> **Description:** The first entry in the [contents](https://github.com/nuttmegg/stews/wiki/contents) and what dictates what some functions return, essentially the main entry<br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.head
 > ```js
