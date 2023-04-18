@@ -94,7 +94,7 @@
 
 > ### Bowls
 > - [Bowl](https://github.com/nuttmegg/stews/wiki/Bowl)<br>
-> - [Bowl Guide](https://github.com/nuttmegg/stews/wiki/Bowl-Guide)<br>
+> - [guide](https://github.com/nuttmegg/stews/wiki/Bowl-Guide)<br>
 > - [content](https://github.com/nuttmegg/stews/wiki/content)<br>
 > - [head](https://github.com/nuttmegg/stews/wiki/head)<br>
 > - [depth](https://github.com/nuttmegg/stews/wiki/depth)<br>
