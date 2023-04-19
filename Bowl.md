@@ -5,9 +5,9 @@
 
 > # Bowl
 > **Description:** A way to chain stews/soups together<br>
-> **Arguments:** `...contents`<br>
+> **Arguments:** `...contents || Array`<br>
 > **Returns:** `[class Bowl]`<br>
-> **Call:** new Bowl(content1 ... contextX);
+> **Call:** new Bowl(content1 ... contextX || Array);
 > ```js
 > const { Stew, Soup, Bowl } = require('stews');
 >
