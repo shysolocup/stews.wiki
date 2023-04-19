@@ -125,5 +125,5 @@ For the most part almost all of the methods from stews and soups are in bowls bu
 <br>
 
 Here's a list of all the methods ported over from stews and soups:<br><br>
-delete(), push(), set(), pull(), pop(), shift(), toString(), join(), joinKeys(), joinValues(), includes(), clear(), filter(), keys, values, entries, map(), mapKey(), mapEntry(), isList(), isPair(), isStew(), isSoup(), swig(), chug(), slice(), sort(), reverse(), front(), back(), rename(), merge(), flat(), flatMap(), splice(), includesValue(), scoop(), startsWith(), endsWith(), toUpperCase(), toLowerCase(), replace(), replaceAll(), append(), vary(), split(), keyOf(), valueOf(), indexOf(), entryOf(), indexOfValue(), lastIndexOf(), length, pour(), forEach() and properties
+delete(), push(), set(), pull(), pop(), shift(), toString(), join(), joinKeys(), joinValues(), includes(), clear(), filter(), filterBy() keys, values, entries, map(), mapKey(), mapEntry(), isList(), isPair(), isStew(), isSoup(), swig(), chug(), slice(), sort(), reverse(), front(), back(), rename(), merge(), flat(), flatMap(), splice(), includesValue(), scoop(), startsWith(), endsWith(), toUpperCase(), toLowerCase(), replace(), replaceAll(), append(), vary(), split(), keyOf(), valueOf(), indexOf(), entryOf(), indexOfValue(), lastIndexOf(), length, pour(), forEach(), copy() and properties
 <br><br>
