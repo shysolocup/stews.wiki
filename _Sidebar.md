@@ -73,6 +73,7 @@
 > - [mapKey()](https://github.com/nuttmegg/stews/wiki/mapKey())<br>
 > - [mapEntry()](https://github.com/nuttmegg/stews/wiki/mapEntry())<br>
 > - [sort()](https://github.com/nuttmegg/stews/wiki/sort())<br>
+> - [sortBy()](https://github.com/nuttmegg/stews/wiki/sortBy())<br>
 > - [reverse()](https://github.com/nuttmegg/stews/wiki/reverse())<br>
 > - [rename()](https://github.com/nuttmegg/stews/wiki/rename())<br>
 > - [dump()](https://github.com/nuttmegg/stews/wiki/dump())<br>
