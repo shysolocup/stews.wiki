@@ -47,6 +47,9 @@
 > - [joinValues()](https://github.com/nuttmegg/stews/wiki/joinValues())<br>
 > - [toString()](https://github.com/nuttmegg/stews/wiki/toString())<br>
 > - [stringify()](https://github.com/nuttmegg/stews/wiki/stringify())<br>
+> - [wait()](https://github.com/nuttmegg/stews/wiki/wait())<br>
+> - [hold()](https://github.com/nuttmegg/stews/wiki/hold())<br>
+> - [stop()](https://github.com/nuttmegg/stews/wiki/stop())<br>
 > - [copy()](https://github.com/nuttmegg/stews/wiki/copy())<br>
 
 > ### Checking Information
