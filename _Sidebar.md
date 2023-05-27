@@ -69,6 +69,9 @@
 > - [set()](https://github.com/nuttmegg/stews/wiki/set())<br>
 > - [replace()](https://github.com/nuttmegg/stews/wiki/replace())<br>
 > - [replaceAll()](https://github.com/nuttmegg/stews/wiki/replaceAll())<br>
+> - [trim()](https://github.com/nuttmegg/stews/wiki/trim())<br>
+> - [trimKeys()](https://github.com/nuttmegg/stews/wiki/trimKeys())<br>
+> - [trimValues()](https://github.com/nuttmegg/stews/wiki/trimValues())<br>
 > - [toLowerCase()](https://github.com/nuttmegg/stews/wiki/toLowerCase())<br>
 > - [toUpperCase()](https://github.com/nuttmegg/stews/wiki/toUpperCase())<br>
 > - [map()](https://github.com/nuttmegg/stews/wiki/map())<br>
@@ -94,9 +97,6 @@
 > - [split()](https://github.com/nuttmegg/stews/wiki/split())<br>
 > - [slice()](https://github.com/nuttmegg/stews/wiki/slice())<br>
 > - [splice()](https://github.com/nuttmegg/stews/wiki/splice())<br>
-> - [trim()](https://github.com/nuttmegg/stews/wiki/trim())<br>
-> - [trimKeys()](https://github.com/nuttmegg/stews/wiki/trimKeys())<br>
-> - [trimValues()](https://github.com/nuttmegg/stews/wiki/trimValues())<br>
 
 > ### Bowls
 > - [Bowl](https://github.com/nuttmegg/stews/wiki/Bowl)<br>
