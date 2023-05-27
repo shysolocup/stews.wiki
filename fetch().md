@@ -7,7 +7,7 @@
 > **Description:** fetch works similarly to [get()](https://github.com/nuttmegg/stews/wiki/get()) but it gets the full entry instead of just the value.<br>
 > **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Object`<br>
-> **Call:** object.fetch(index)
+> **Call:** object.fetch(entry)
 > ```js
 > const { Stew, Soup } = require('stews');
 >
