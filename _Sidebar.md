@@ -24,6 +24,7 @@
 
 > ### Getting/Using Information
 > - [get()](https://github.com/nuttmegg/stews/wiki/get())<br>
+> - [fetch()](https://github.com/nuttmegg/stews/wiki/fetch())<br>
 > - [find()](https://github.com/nuttmegg/stews/wiki/find())<br>
 > - [front()](https://github.com/nuttmegg/stews/wiki/front())<br>
 > - [back()](https://github.com/nuttmegg/stews/wiki/back())<br>
