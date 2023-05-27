@@ -5,7 +5,7 @@
 
 > # fetch()
 > **Description:** fetch works similarly to [get()](https://github.com/nuttmegg/stews/wiki/get()) but it gets the full entry instead of just the value.<br>
-> **Arguments:** `index`<br>
+> **Arguments:** `entry`(index or key)<br>
 > **Returns:** `Object`<br>
 > **Call:** object.fetch(index)
 > ```js
@@ -17,7 +17,9 @@
 >
 > list.fetch(0); // { value: "a", index: 0 }
 > list.fetch(1); // { value: "b", index: 1 }
+> list.fetch("c"); // { value: "c", index: 2 }
 >
 > pair.fetch(0); // { key: "key0", value: "value0", index: 0 }
 > pair.fetch(1); // { key: "key1", value: "value1", index: 1 }
+> pair.fetch("key1"); // { key: "key1", value: "value1", index: 1 }
 > ```
