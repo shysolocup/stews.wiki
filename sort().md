@@ -5,6 +5,7 @@
 
 > # sort()
 > **Description:** Sorts each entry of a stew/soup<br>
+> **Arguments:** `?compareFunction`
 > **Returns:** `Stew/Soup`<br>
 > **Calls:** 
 > - object.sort();
