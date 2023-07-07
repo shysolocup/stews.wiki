@@ -99,7 +99,16 @@
 > - [slice()](https://github.com/paigeroid/stews/wiki/slice())<br>
 > - [splice()](https://github.com/paigeroid/stews/wiki/splice())<br>
 
-> ### 1.7.0
+> ### Noodle
+> - [Noodle](https://github.com/paigeroid/stews/wiki/Noodle)<br>
+> - [content](https://github.com/paigeroid/stews/wiki/content)<br>
+> - [words](https://github.com/paigeroid/stews/wiki/words)<br>
+> - [wordCount](https://github.com/paigeroid/stews/wiki/wordCount)<br>
+> - [word functions](https://github.com/paigeroid/stews/wiki/word-functions)
+> - [indexesOf()](https://github.com/paigeroid/stews/wiki/indexesOf())
+> - [lastIndexesOf()](https://github.com/paigeroid/stews/wiki/lastIndexesOf())
+> - [getCharCode()](https://github.com/paigeroid/stews/wiki/getCharCode())
+> - [getCodePoint()](https://github.com/paigeroid/stews/wiki/getCodePoint())
 
 > ### Random
 > - [random](https://github.com/paigeroid/stews/wiki/random)<br>
