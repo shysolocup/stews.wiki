@@ -5,6 +5,7 @@
 
 > # toUpperCase()
 > **Description:** turns every string (key or value) to uppercase<br>
+> **Arguments:** `indexes` <br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.toUpperCase();
 > ```js
