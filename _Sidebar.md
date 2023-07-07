@@ -10,6 +10,7 @@
 > ### Basic Stuff
 > - [Stew](https://github.com/paigeroid/stews/wiki/Stew)<br>
 > - [Soup](https://github.com/paigeroid/stews/wiki/Soup)<br>
+> - [Noodle](https://github.com/paigeroid/stews/wiki/Noodle)<br>
 > - [insides](https://github.com/paigeroid/stews/wiki/insides)<br>
 > - [type](https://github.com/paigeroid/stews/wiki/type)<br>
 > - [from()](https://github.com/paigeroid/stews/wiki/from())<br>
