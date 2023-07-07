@@ -98,17 +98,7 @@
 > - [slice()](https://github.com/paigeroid/stews/wiki/slice())<br>
 > - [splice()](https://github.com/paigeroid/stews/wiki/splice())<br>
 
-> ### Bowls ( REMOVED FOR RIGHT NOW AS OF 1.7.0 )
-> - [Bowl](https://github.com/paigeroid/stews/wiki/Bowl)<br>
-> - [guide](https://github.com/paigeroid/stews/wiki/Bowl-Guide)<br>
-> - [content](https://github.com/paigeroid/stews/wiki/content)<br>
-> - [head](https://github.com/paigeroid/stews/wiki/head)<br>
-> - [depth](https://github.com/paigeroid/stews/wiki/depth)<br>
-> - [grab()](https://github.com/paigeroid/stews/wiki/grab())<br>
-> - [put()](https://github.com/paigeroid/stews/wiki/put())<br>
-> - [take()](https://github.com/paigeroid/stews/wiki/take())<br>
-> - [stir()](https://github.com/paigeroid/stews/wiki/stir())<br>
-> - [modding](https://github.com/paigeroid/stews/wiki/bowl-modding)<br>
+> ### 1.7.0
 
 > ### Random
 > - [random](https://github.com/paigeroid/stews/wiki/random)<br>
