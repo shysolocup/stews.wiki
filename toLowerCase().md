@@ -5,6 +5,7 @@
 
 > # toLowerCase()
 > **Description:** turns every string (key or value) to lowercase<br>
+> **Arguments:** `indexes` <br>
 > **Returns:** `Stew/Soup`<br>
 > **Call:** object.toLowerCase();
 > ```js
