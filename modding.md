@@ -7,6 +7,7 @@
 > **Description:** Stews and soups have a few main ways that you can mod them to create your own methods:<br>
 > - Function
 > - Property
+> - Class
 > - prototype
 >
 > look below to see how they work and how to use them
@@ -19,7 +20,7 @@
 > > **Arguments:** `name`, `Function`, `?primary`<br>
 > > - **Primary:** If primary is true it will show up on properties.info and near the top of properties.methods<br>
 > >
-> > **Returns:** `[class StewFunctionMaker/SoupFunctionMaker]`<br>
+> > **Returns:** `[class FunctionMaker]`<br>
 > > **Aliases:** function, Func, func
 > > ```js
 > > const { Stew, Soup } = require('stews');
@@ -49,7 +50,7 @@
 > > - **Set:** Set lets you change what happens when someone tries to set the value of the property
 > > - **Primary:** If primary is true it will show up on properties.info and near the top of properties.methods<br>
 > >
-> > **Returns:** `[class StewPropertyMaker/SoupPropertyMaker]`<br>
+> > **Returns:** `[class PropertyMaker]`<br>
 > > **Aliases:** property, prop, Prop<br>
 > > ```js
 > > const { Stew, Soup } = require('stews');
@@ -68,6 +69,39 @@
 > >
 > > console.log(soup.prop1); // "this is a new soup prop"
 > > console.log(soup.prop2); // 3
+> > ```
+>
+> <br>
+>
+> > ## Class
+> > **Description:** Used to make new automatically setup stew and soup classes<br>
+> > **Arguments:** `name`, `value`<br>
+> > **Returns:** `[class ClassMaker]`<br>
+> > **Aliases:** class<br>
+> > ```js
+> > const { Soup } = require('stews');
+> >
+> > new Soup.Class("Leaderboard", class {
+> >     constructor(func) {
+> >         let parent = this.parent;
+> > 
+> >         if (!func) func = function(a, b) {
+> >             return b - a;
+> >         }
+> >
+> >         return parent.sortBy(parent.values, func);
+> >     }
+> > });
+> >
+> >
+> > let thing = new Soup({
+> >     player1: 50,
+> >     player2: 10,
+> >     player3: 100,
+> > });
+> >
+> >
+> > console.log(new thing.Leaderboard()); // { player3: 100, player1: 50, player2: 10 }
 > > ```
 >
 > <br>
