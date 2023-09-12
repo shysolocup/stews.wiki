@@ -93,13 +93,11 @@
 > >     }
 > > });
 > >
-> >
 > > let thing = new Soup({
 > >     player1: 50,
 > >     player2: 10,
 > >     player3: 100,
 > > });
-> >
 > >
 > > console.log(new thing.Leaderboard()); // { player3: 100, player1: 50, player2: 10 }
 > > ```
