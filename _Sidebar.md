@@ -21,7 +21,7 @@
 > - [prototype](https://github.com/paigeroid/stews/wiki/prototype)<br>
 > - [properties](https://github.com/paigeroid/stews/wiki/properties)<br>
 > - [iteration](https://github.com/paigeroid/stews/wiki/iteration)<br>
-> - [modding](https://github.com/paigeroid/stews/wiki/modding)<br>
+> - [modding](https://github.com/paigeroid/aepl/wiki)<br>
 
 > ### Getting/Using Information
 > - [get()](https://github.com/paigeroid/stews/wiki/get())<br>
