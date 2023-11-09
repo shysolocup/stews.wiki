@@ -3,7 +3,7 @@ type: `String`
 
 <table>
 <tr>
-<td> <b>list:</b> </td>
+<td> <b>list:</b> </td> <td> <b>pair:</b> </td>
 </tr>
 <tr>
 <td>
@@ -17,9 +17,6 @@ console.log(arr.type); // "list"
 ```
 
 </td>
-<tr>
-<td> <b>pair:</b> </td>
-<tr>
 <td>
 
 ```js
