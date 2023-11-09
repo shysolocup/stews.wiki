@@ -10,12 +10,8 @@ arguments:
 - object `Any`: object to be converted into 
 - splitter `String`
 
-| <h3>[source](https://github.com/paigeroid/stews/tree/main/src/Stew)<h3> |
-| - |
-
-### [properties](https://github.com/paigeroid/stews/wiki/Stew:properties)
-
-### [methods](https://github.com/paigeroid/stews/wiki/Stew:methods)
+| <h3>[source](https://github.com/paigeroid/stews/tree/main/src/Stew)<h3> | <h3>[properties](https://github.com/paigeroid/stews/wiki/Stew:properties)</h3> | <h3>[methods](https://github.com/paigeroid/stews/wiki/Stew:methods)</h3> |
+| - | - | - |
 
 <br>
 
