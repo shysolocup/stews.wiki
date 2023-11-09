@@ -7,3 +7,5 @@
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew:properties:values) values</b> | `Array` | the stew's values |
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew:properties:entries) entries</b> | `Array` | the stew's entries |
 | |
+
+<br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew) </h1>
