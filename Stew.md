@@ -9,6 +9,7 @@ type: `AeplClass`
 arguments:
 - object `Any`: object to be converted into 
 - splitter `String`
+<br>
 
 ### [source](https://github.com/paigeroid/stews/tree/main/src/Stew)
 
