@@ -11,9 +11,7 @@ type: `Set` or `Map`
 ```js
 const { Stew } = require('stews');
 
-
 let arr = new Stew([ 1, 2, 3 ]);
-
 
 console.log(arr.insides); // Set(3) { 1, 2, 3 }
 ```
@@ -27,9 +25,7 @@ console.log(arr.insides); // Set(3) { 1, 2, 3 }
 ```js
 const { Stew } = require('stews');
 
-
 let obj = new Stew({ key1: "val1", key2: "val2" });
-
 
 console.log(obj.insides); // Map(2) { key1 => "val1", key2 => "val2" }
 ```
