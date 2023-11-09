@@ -11,12 +11,8 @@ arguments:
 - splitter `String`
 
 ### [source](https://github.com/paigeroid/stews/tree/main/src/Stew)
-<br>
-
-| | |
-| - | - |
-| <b>[properties](https://github.com/paigeroid/stews/wiki/Stew:properties)</b> | <b>[methods](https://github.com/paigeroid/stews/wiki/Stew:methods)</b> |
-| |
+### [properties](https://github.com/paigeroid/stews/wiki/Stew:properties)
+### [methods](https://github.com/paigeroid/stews/wiki/Stew:methods)
 
 <br>
 
