@@ -1,5 +1,7 @@
-# Change Logs
-If you want to check out the different versions and their changes check out the [releases](https://github.com/paigeroid/stews/releases)
+## Disclaimer
+this project is created out of love for Node.JS<br>
+this project and the developers behind it are:
+- not associated with the creators of Node.JS
+- not responsible for anything created using Stews
 
-# Source Code
-For a look into the development side check out the [index.js file](https://github.com/paigeroid/stews/blob/main/index.js)<br>
+<br>
