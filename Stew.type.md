@@ -31,8 +31,6 @@ console.log(obj.type); // "pair"
 ```
 
 </td>
-<tr>
-</tr>
 </table>
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew-properties) </h1>
