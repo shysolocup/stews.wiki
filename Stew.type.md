@@ -13,7 +13,7 @@ const { Stew } = require('stews');
 
 let arr = new Stew(Array);
 
-console.log(arr.type); // "list"
+console.log(arr.type);
 ```
 
 </td>
@@ -24,7 +24,22 @@ const { Stew } = require('stews');
 
 let obj = new Stew(Object);
 
-console.log(obj.type); // "pair"
+console.log(obj.type);
+```
+
+</td>
+<tr>
+<td>
+
+```js
+list
+```
+
+</td>
+<td>
+
+```js
+pair
 ```
 
 </td>
