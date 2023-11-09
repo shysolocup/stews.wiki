@@ -7,7 +7,6 @@ If you have any issues, bugs, or suggestions report them [here](https://github.c
 <br>
 
 ---
-
 <br>
 
 ### Installations
