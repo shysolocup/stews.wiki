@@ -27,4 +27,4 @@ new Stew([ "a", "b", "c" ]); // Stew(3) [ "a", "b", "c" ]
 new Stew({ key1: "val1", key2: "val2" }); // Stew(2) { key1: "val1", key2: "val2" }
 ```
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/noscord.js/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki) </h1>
