@@ -15,7 +15,7 @@ arguments:
 
 | | |
 | - | - |
-| <b>[properties](https://github.com/paigeroid/stews/wiki/Stew/properties)</b> | <b>[methods](https://github.com/paigeroid/stews/wiki/Stew/methods)</b> |
+| <b>[properties](https://github.com/paigeroid/stews/wiki/Stew:properties)</b> | <b>[methods](https://github.com/paigeroid/stews/wiki/Stew:methods)</b> |
 | |
 
 <br>
