@@ -16,7 +16,7 @@ If you have any issues, bugs, or suggestions report them [here](https://github.c
 > npm i paigeroid/stews
 > ```
 
-<br><br>
+<br>
 
 | | | | |
 |-|-|-|-|
