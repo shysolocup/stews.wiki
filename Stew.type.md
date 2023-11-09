@@ -1,6 +1,8 @@
 type of the stew<br>
 type: `String`
 
+<br>
+
 <table>
 <tr>
 <td> <b>list:</b> </td> <td> <b>pair:</b> </td>
