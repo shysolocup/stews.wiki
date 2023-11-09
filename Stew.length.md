@@ -1,6 +1,8 @@
 length of the stew<br>
 type: `Number`<br>
-alts: size
+
+alts:
+- size
 
 <br>
 
