@@ -11,6 +11,12 @@ arguments:
 - splitter `String`
 
 ### [source](https://github.com/paigeroid/stews/tree/main/src/Stew)
+<br>
+
+| | |
+| - | - |
+| <b>[properties](https://github.com/paigeroid/stews/wiki/Stew/properties)</b> | <b>[methods](https://github.com/paigeroid/stews/wiki/Stew/methods)</b> |
+| |
 
 <br>
 
@@ -24,3 +30,5 @@ new Stew([ "a", "b", "c" ]); // Stew(3) [ "a", "b", "c" ]
 
 // pair
 new Stew({ key1: "val1", key2: "val2" }); // Stew(2) { key1: "val1", key2: "val2" }
+```
+<br>
