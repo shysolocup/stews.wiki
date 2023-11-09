@@ -35,4 +35,4 @@ console.log(obj.insides); // Map(2) { key1 => "val1", key2 => "val2" }
 </tr>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew#properties) </h1>
+<br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew>properties) </h1>
