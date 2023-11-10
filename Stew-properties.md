@@ -6,6 +6,5 @@
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.keys) keys</b> | `Array` | the stew's keys |
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.values) values</b> | `Array` | the stew's values |
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.entries) entries</b> | `Array` | the stew's entries |
-| |
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew) </h1>
