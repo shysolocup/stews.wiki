@@ -34,17 +34,19 @@ console.log(obj.type);
 <td>
 
 ```js
-list
+"list"
 ```
 
 </td>
 <td>
 
 ```js
-pair
+"pair"
 ```
 
 </td>
 </table>
+
+### [source](https://github.com/paigeroid/stews/blob/main/src/Stew/construct/__form.js)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew-properties) </h1>
