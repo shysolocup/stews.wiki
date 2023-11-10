@@ -54,5 +54,6 @@
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.valueOf()) valueOf()</b> | `Function` | gets the value of a key or index |
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.vary()) vary()</b> | `Function` | lets you change output depending on the stew's type |
 
+### [source](https://github.com/paigeroid/stews/tree/main/src/Stew/properties)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew) </h1>
