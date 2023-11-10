@@ -18,7 +18,7 @@ const { Stew } = require('stews');
 
 let arr = new Stew([ 1, 2, 3 ]);
 
-console.log(arr.length); // 3
+console.log(arr.length);
 ```
 
 </td>
@@ -29,10 +29,27 @@ const { Stew } = require('stews');
 
 let obj = new Stew({ key1: "val1", key2: "val2" });
 
-console.log(obj.length); // 2
+console.log(obj.length);
+```
+
+</td>
+<tr>
+<td>
+
+```js
+3
+```
+
+</td>
+<td>
+
+```js
+2
 ```
 
 </td>
 </table>
+
+### [source](https://github.com/paigeroid/stews/blob/main/src/Stew/properties/length.js)
 
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew-properties) </h1>
