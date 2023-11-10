@@ -1,3 +1,5 @@
+### [source](https://github.com/paigeroid/stews/tree/main/src/Stew/properties)
+
 | Name | Type | Description
 | - | - | - |
 | <b>[🛈](https://github.com/paigeroid/stews/wiki/Stew.insides) insides</b> | `Any` | the content inside of the Stew |
