@@ -47,4 +47,6 @@ console.log(obj.values);
 </td>
 </table>
 
+### [source](https://github.com/paigeroid/stews/blob/main/src/Stew/properties/values.js)
+
 <br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew-properties) </h1>
