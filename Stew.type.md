@@ -47,6 +47,6 @@ console.log(obj.type);
 </td>
 </table>
 
-### [source](https://github.com/paigeroid/stews/blob/main/src/Stew/construct/__form.js)
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/construct/__form.js)
 
-<br> <h1> [🢀 Back](https://github.com/paigeroid/stews/wiki/Stew-properties) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-properties) </h1>
