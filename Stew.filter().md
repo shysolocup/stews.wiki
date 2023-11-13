@@ -16,7 +16,8 @@ const { Stew } = require('stews');
 let arr = new Stew([ "abc", "def", "abcdef" ]);
 
 console.log(arr.filter( (v, i) => {
-    return v.includes("abc"); // if it doesn't include "abc" remove it
+    // if it doesn't include "abc" remove it
+    return v.includes("abc");
 }));
 ```
 
@@ -29,7 +30,8 @@ const { Stew } = require('stews');
 let obj = new Stew({ key1: "val1", key2: "valA", key3: "B" });
 
 console.log(obj.filter( (k, v, i) => {
-    return v.includes("val"); // if it doesn't include "val" remove it
+    // if it doesn't include "val" remove it
+    return v.includes("val");
 }));
 ```
 
