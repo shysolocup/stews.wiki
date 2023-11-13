@@ -31,7 +31,7 @@ console.log(copy);
 ```js
 const { Stew } = require('stews');
 
-let obj = new Stew([ key1: "val1", key2: "val3" ]);
+let obj = new Stew({ key1: "val1", key2: "val3" });
 let copy = obj.copy();
 
 obj[1] = "val2";
