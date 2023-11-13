@@ -14,10 +14,16 @@ arguments:
 > > <td> 
 > >
 > > <value `Any`> <br> <index `Number`>
+> > ```js
+> > .forEach( (value, index) => { } );
+> > ```
 > >
 > > </td> <td> 
 > >
 > > <key `String`> <br> <value `Any`> <br> <index `Number`>
+> > ```js
+> > .forEach( (key, value, index) => { } );
+> > ```
 > >
 > > </td>
 > > </tr>
