@@ -7,9 +7,17 @@ alt names:
 <br>
 
 arguments:
-- index `Number`
-- key/value `Any`
-- ?value `Any`
+> - index `Number`<br>
+> index to append at<br>
+> puts the appended entry infront of the index
+
+> - key/value `Any` <br>
+> key or value to append<br>
+> for lists you only use the value
+
+> - ?value `Any`<br>
+> optional value to append<br>
+> only used in pairs
 
 <br>
 
