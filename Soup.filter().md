@@ -4,7 +4,8 @@ type: `Function`
 arguments:
 > - checker `Function`:<br>
 > goes through every entry with the function<br>
-> if it returns false it removes that entry
+> if it returns false it removes that entry<br>
+> see [Soup.forEach()](https://github.com/paishee/stews/wiki/Soup.forEach()) for more info
 
 <br>
 
