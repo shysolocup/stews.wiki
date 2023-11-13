@@ -1,4 +1,4 @@
-inserts a new entry at a given index<br>
+creates a separate copy of the stew<br>
 type: `Function`
 
 <br>
