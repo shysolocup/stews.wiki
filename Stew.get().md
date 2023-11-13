@@ -13,10 +13,10 @@ type: `Function`
 ```js
 const { Stew } = require('stews');
 
-let arr = new Stew([ "a", "b" ]);
+let arr = new Stew([ "val1", "val2" ]);
 
-console.log(arr.get("a")); // "a"
-console.log(arr.get(0)); // "a"
+console.log(arr.get("val1"));
+console.log(arr.get(0));
 ```
 
 </td>
@@ -25,13 +25,10 @@ console.log(arr.get(0)); // "a"
 ```js
 const { Stew } = require('stews');
 
-let obj = new Stew([ key1: "val1", key2: "val3" ]);
-let copy = obj.copy();
+let obj = new Stew({ key1: "val1" });
 
-obj[1] = "val2";
-
-console.log(obj);
-console.log(copy);
+console.log(obj.get("key1"));
+console.log(obj.get(0));
 ```
 
 </td>
@@ -39,21 +36,21 @@ console.log(copy);
 <td>
 
 ```js
-"a" // get by key
-"a" // get by index
+"val1" // get by key
+"val1" // get by index
 ```
 
 </td>
 <td>
 
 ```js
-Stew(2) { key1: "val1", key2: "val2" } // original
-Stew(2) { key1: "val1", key2: "val3" } // copy
+"val1" // get by key
+"val1" // get by index
 ```
 
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/copy.js)
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/get.js)
 
 <br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
