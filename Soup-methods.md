@@ -3,7 +3,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.append()) append()</b> | `Function` | inserts a new entry at a given index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.chug()) chug()</b> | `Function` | checks if every entry passes a given check |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.clear()) clear()</b> | `Function` | removes every entry |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.copy()) copy()</b> | `Function` | creates a copy of the soup |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.copy()) copy()</b> | `Function` | creates a separate copy of the soup |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.delete()) delete()</b> | `Function` | deletes an entry |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.dump()) dump()</b> | `Function` | dumps data into a file |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.endsWith()) endsWith()</b> | `Function` | checks if a soup ends with stuff |
