@@ -1,0 +1,58 @@
+goes through every entry<br>
+type: `Function`
+
+<br>
+
+<table>
+<tr>
+<td> <b>list:</b> </td> <td> <b>pair:</b> </td>
+</tr>
+<tr>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+let arr = new Stew([ "a", "b" ]);
+
+arr.forEach( (v, i) => {
+    console.log(v, i);
+});
+```
+
+</td>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+let obj = new Stew({ key1: "val1", key2: "val2" });
+
+obj.forEach( (k, v, i) => {
+    console.log(k, v, i);
+});
+```
+
+</td>
+<tr>
+<td>
+
+```js
+"a" 0
+"b" 1 
+```
+
+</td>
+<td>
+
+```js
+"key1" "val1" 0
+"key2" "val2" 1
+```
+
+</td>
+</table>
+
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/forEach.js)
+
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
