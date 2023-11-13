@@ -1,6 +1,6 @@
 | Name | Type | Description
 | - | - | - |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.insides) insides</b> | `Any` | the content inside of the Stew |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.insides) insides</b> | `Any` | the content inside of the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.type) type</b> | `String` | the stew's type (list or pair) |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.length) length</b> | `Number` | the stew's length |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.keys) keys</b> | `Array` | the stew's keys |
