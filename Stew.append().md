@@ -1,6 +1,11 @@
 inserts a new entry at a given index<br>
 type: `Function`
 
+arguments:
+- index `Number`
+- key/value `Any`
+- ?value `Any`
+
 <br>
 
 <table>
