@@ -1,0 +1,56 @@
+goes through every entry<br>
+type: `Function`
+
+<br>
+
+<table>
+<tr>
+<td> <b>list:</b> </td> <td> <b>pair:</b> </td>
+</tr>
+<tr>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+let arr = new Stew([ "abc", "def", "abcdef" ]);
+
+console.log(arr.filter( (v, i) => {
+    return v.includes("abc"); // if it doesn't include "abc" remove it
+}));
+```
+
+</td>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+let obj = new Stew({ key1: "val1", key2: "valA", key3: "B" });
+
+console.log(obj.filter( (k, v, i) => {
+    return v.includes("val"); // if it doesn't include "val" remove it
+}));
+```
+
+</td>
+<tr>
+<td>
+
+```js
+Stew(2) [ "abc", "abcdef" ] 
+```
+
+</td>
+<td>
+
+```js
+Stew(2) { key1: "val1", key2: "valA" }
+```
+
+</td>
+</table>
+
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/filter.js)
+
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
