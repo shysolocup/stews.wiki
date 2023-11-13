@@ -1,4 +1,4 @@
-goes through every entry<br>
+removes entries that don't return true<br>
 type: `Function`
 
 <br>
