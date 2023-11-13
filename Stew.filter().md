@@ -1,6 +1,11 @@
 removes entries that don't pass a check function<br>
 type: `Function`
 
+arguments:
+> - checker `Function`:<br>
+> goes through every entry with the function<br>
+> if it returns false it removes that entry
+
 <br>
 
 <table>
