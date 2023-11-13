@@ -7,7 +7,7 @@ type: `AeplClass`
 <br>
 
 arguments:
-- object `Any`: object to be converted into 
+- object `Any`: object to be converted
 - splitter `String`
 
 | <h3>[properties](https://github.com/paishee/stews/wiki/Stew-properties)</h3> | <h3>[methods](https://github.com/paishee/stews/wiki/Stew-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/Stew)<h3> |
