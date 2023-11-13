@@ -1,4 +1,4 @@
-removes entries that don't return true<br>
+removes entries that don't pass a check function<br>
 type: `Function`
 
 <br>
