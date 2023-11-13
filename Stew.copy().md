@@ -28,11 +28,13 @@ console.log(copy);
 ```js
 const { Stew } = require('stews');
 
-let obj = new Stew({ key1: "val1", key3: "val3" });
+let obj = new Stew([ key1: "val1", key2: "val3" ]);
+let copy = obj.copy();
 
-obj.append(1, "key2", "val2");
+obj[1] = "val2";
 
 console.log(obj);
+console.log(copy);
 ```
 
 </td>
@@ -40,19 +42,21 @@ console.log(obj);
 <td>
 
 ```js
-Stew(3) [ "a", "b", "c" ]
+Stew(2) [ "a", "b" ] // original
+Stew(2) [ "a", "c" ] // copy
 ```
 
 </td>
 <td>
 
 ```js
-Stew(3) { key1: "val1", key2: "val2", key3: "val3" }
+Stew(2) { "", "b" } // original
+Stew(2) { "a", "c" } // copy
 ```
 
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/append.js)
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/copy.js)
 
 <br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
