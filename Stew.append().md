@@ -1,6 +1,11 @@
 inserts a new entry at a given index<br>
 type: `Function`
 
+alt names:
+- insert()
+
+<br>
+
 arguments:
 - index `Number`
 - key/value `Any`
