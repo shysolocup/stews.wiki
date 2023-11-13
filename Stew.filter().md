@@ -4,7 +4,7 @@ type: `Function`
 arguments:
 > - checker `Function`:<br>
 > goes through every entry with the function<br>
-> if it returns false it removes that entry
+> if it returns false it removes that entry<br>
 > see [Stew.forEach()](https://github.com/paishee/stews/wiki/Stew.forEach()) for more info
 
 <br>
