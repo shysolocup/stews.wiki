@@ -1,6 +1,9 @@
 gets an entry by index or key<br>
 type: `Function`
 
+alt names:
+- at()
+
 <br>
 
 <table>
