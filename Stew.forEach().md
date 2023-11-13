@@ -1,6 +1,10 @@
 goes through every entry<br>
 type: `Function`
 
+arguments:
+> - func `Function`:<br>
+> goes through every entry and runs the function with the info<br>
+
 <br>
 
 <table>
