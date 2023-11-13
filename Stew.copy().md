@@ -50,8 +50,8 @@ Stew(2) [ "a", "c" ] // copy
 <td>
 
 ```js
-Stew(2) { "", "b" } // original
-Stew(2) { "a", "c" } // copy
+Stew(2) { key1: "val1", key2: "val2" } // original
+Stew(2) { key1: "val1", key2: "val3" } // copy
 ```
 
 </td>
