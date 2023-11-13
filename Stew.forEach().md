@@ -4,6 +4,24 @@ type: `Function`
 arguments:
 > - func `Function`:<br>
 > goes through every entry and runs the function with the info<br>
+> 
+> > sub arguments:
+> > <table>
+> > <tr>
+> > <td> <b>list:</b> </td> <td> <b>pair:</b> </td>
+> > </tr>
+> > <tr>
+> > <td> 
+> >
+> > <value `Any`> <br> <index `Number`>
+> >
+> > </td> <td> 
+> >
+> > <key `String`> <br> <value `Any`> <br> <index `Number`>
+> >
+> > </td>
+> > </tr>
+> > </table>
 
 <br>
 
