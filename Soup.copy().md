@@ -1,6 +1,9 @@
 creates a separate copy of the soup<br>
 type: `Function`
 
+alt names:
+- clone()
+
 <br>
 
 <table>
