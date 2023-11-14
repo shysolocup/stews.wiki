@@ -23,11 +23,11 @@ arguments:
 const { Stew } = require('stews');
 
 
-let arr = new Stew([ "d", "a", "e", "b", "c" ]);
+let arr = new Stew([ "e", "a", "d", "b", "c" ]);
 
 
-arr.shift(); // removes "d"
-arr.shift(1); // removes "e"
+arr.shift(); // removes "e"
+arr.shift(1); // removes "d"
 
 
 console.log(arr);
@@ -40,11 +40,11 @@ console.log(arr);
 const { Stew } = require('stews');
 
 
-let obj = new Stew({ d: 4, a: 1, e: 5, b: 2, c: 3 });
+let obj = new Stew({ e: 5, a: 1, d: 4, b: 2, c: 3 });
 
 
-obj.shift(); // removes d
-obj.shift(1); // removes e
+obj.shift(); // removes e
+obj.shift(1); // removes d
 
 
 console.log(obj);
@@ -68,6 +68,6 @@ Stew(3) { a: 1, b: 2, c: 3 }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/pop.js)
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/shift.js)
 
 <br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
