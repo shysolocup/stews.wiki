@@ -53,14 +53,14 @@ console.log(obj);
 <td>
 
 ```js
-Soup(4) [ "a", "b", "c" ]
+Soup(3) [ "a", "b", "c" ]
 ```
 
 </td>
 <td>
 
 ```js
-Soup(4) { key1: "val1", key2: "val2", key3: "val3" }
+Soup(3) { key1: "val1", key2: "val2", key3: "val3" }
 ```
 
 </td>
