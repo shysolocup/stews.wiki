@@ -11,7 +11,7 @@ arguments:
 > thing to be converted
 
 > - joiner `String`:<br>
-> what it should join using if it's an array or another object
+> what it should join using if it's an array or another object that can be joined
 
 <br>
 
