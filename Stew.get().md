@@ -1,7 +1,7 @@
 gets an entry by index or key<br>
 type: `Function`
 
-works the same as
+works the same as:
 ```js
 Stew[entry];
 Stew.key
