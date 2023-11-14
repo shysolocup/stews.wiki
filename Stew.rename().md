@@ -53,14 +53,14 @@ console.log(obj);
 <td>
 
 ```js
-Stew(4) [ "a", "b", "c" ]
+Stew(3) [ "a", "b", "c" ]
 ```
 
 </td>
 <td>
 
 ```js
-Stew(4) { key1: "val1", key2: "val2", key3: "val3" }
+Stew(3) { key1: "val1", key2: "val2", key3: "val3" }
 ```
 
 </td>
