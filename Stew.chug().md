@@ -1,4 +1,5 @@
-inserts a new entry at a given index<br>
+checks if every entry passes a given check<br>
+alternative to [Stew.swig()](https://github.com/paishee/stews/wiki/Stew.swig())<br>
 type: `Function`
 
 alt names:
