@@ -1,6 +1,12 @@
 gets the first entry<br>
 type: `Function`
 
+alt names:
+- front()
+- start()
+
+<br>
+
 arguments:
 > - ?offset `Number`<br>
 > optional offset from the first index
