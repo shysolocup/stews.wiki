@@ -2,8 +2,8 @@ concats layers into one object<br>
 type: `Function`
 
 arguments:
-> - depth `Number`<br>
-> how many layers it should flatten
+> - ?depth `Number`<br>
+> optional depth telling it how many layers it should flatten
 
 <br>
 
