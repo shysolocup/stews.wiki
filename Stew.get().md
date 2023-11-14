@@ -22,10 +22,17 @@ arguments:
 ```js
 const { Stew } = require('stews');
 
+
 let arr = new Stew([ "val1", "val2" ]);
+
 
 console.log(arr.get("val1"));
 console.log(arr.get(0));
+
+
+// these work the same
+arr["val1"];
+arr[0];
 ```
 
 </td>
@@ -34,10 +41,17 @@ console.log(arr.get(0));
 ```js
 const { Stew } = require('stews');
 
+
 let obj = new Stew({ key1: "val1" });
+
 
 console.log(obj.get("key1"));
 console.log(obj.get(0));
+
+
+// these work the same
+obj["key1"];
+obj[0];
 ```
 
 </td>
