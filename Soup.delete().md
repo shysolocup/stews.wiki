@@ -3,7 +3,8 @@ type: `Function`
 
 works the same as:
 ```js
-delete example[entry];
+delete Soup[entry];
+delete Soup.key;
 ```
 
 alt names:
