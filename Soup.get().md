@@ -8,7 +8,7 @@ alt names:
 
 arguments:
 > - entry `Any`:<br>
-> index or key
+> index or key to get
 
 <br>
 
