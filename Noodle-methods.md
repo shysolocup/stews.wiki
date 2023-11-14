@@ -24,10 +24,8 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.includes()) includes()</b> | `Function` | checks if it has stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.indexOf()) indexOf()</b> | `Function` | gets the first index of a given word or character |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.indexesOf()) indexesOf()</b> | `Function` | gets all indexes of a given word or character |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.join()) join()</b> | `Function` | joins the stew into a string |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.joinVals()) joinVals()</b> | `Function` | joins the stew's values into a string |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.keyOf()) keyOf()</b> | `Function` | gets the key of a value or index |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.last()) last()</b> | `Function` | gets the last entry in the stew |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.last()) last()</b> | `Function` | gets the last character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.lastWord()) lastWord()</b> | `Function` | gets the last word |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.lastIndexOf()) lastIndexOf()</b> | `Function` | gets the last index of a key |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.map()) map()</b> | `Function` | overwrites all values with something |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.mapKeys()) mapKeys()</b> | `Function` | overwrites all keys with something |
