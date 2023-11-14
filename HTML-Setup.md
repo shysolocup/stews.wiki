@@ -1,6 +1,5 @@
-<div align="center" text-align="center">
-<h1>🍲 <u>Stews Documentation</u> 🍲</h1>
-</div>
+# \*\*DEPRECATED\*\*
+
 
 ## Importing
 *Note: Some things may not function as intended because of HTML spaghetti*<br>
