@@ -68,7 +68,7 @@ Stew(3) [ "a", "B", "c" ] // turns only indexes 0 and 2
 
 ```js
 Stew(3) { key1: "val1", key2: "val2", key3: "val3" } // turns all entries to lowercase
-Stew(3) { key1: "val1", key2: "val2", key3: "val3" } // turns only indexes 0 and 2
+Stew(3) { key1: "val1", KEY2: "VAL2", key3: "val3" } // turns only indexes 0 and 2
 ```
 
 </td>
