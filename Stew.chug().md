@@ -47,17 +47,17 @@ console.log(arr.chug( (v, i) => {
 const { Stew } = require('stews');
 
 
-let arr = new Stew({ key1: "abc", key2: 123 });
+let obj = new Stew({ key1: "abc", key2: 123 });
 
 
-console.log(arr.chug( (k, v, i) => {
-    returns false because not every value is a number
+console.log(obj.chug( (k, v, i) => {
+    // returns false because not every value is a number
     return typeof v == "number";
 }));
 
 
-console.log(arr.chug( (k, v, i) => {
-    returns true because every value is not an object
+console.log(obj.chug( (k, v, i) => {
+    // returns true because every value is not an object
     return typeof v != "object";
 }));
 ```
