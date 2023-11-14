@@ -4,7 +4,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.chug()) chug()</b> | `Function` | checks if every entry passes a given check |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.clear()) clear()</b> | `Function` | removes every entry |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.copy()) copy()</b> | `Function` | creates a separate copy of the soup |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.delete()) delete()</b> | `Function` | deletes an entry |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.delete()) delete()</b> | `Function` | deletes an entry by key or index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.dump()) dump()</b> | `Function` | dumps data into a file |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.endsWith()) endsWith()</b> | `Function` | checks if a soup ends with stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.entryOf()) entryOf()</b> | `Function` | gets the full entry of a key or index |
