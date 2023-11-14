@@ -59,8 +59,8 @@ console.log(obj.toLowerCase(0, 2));
 <td>
 
 ```js
-Stew(3) [ "a", "a", "b" ] // turns all entries to lowercase
-Stew(3) [ "a", "B", "a" ] // turns only indexes 0 and 2
+Stew(3) [ "a", "b", "c" ] // turns all entries to lowercase
+Stew(3) [ "a", "B", "c" ] // turns only indexes 0 and 2
 ```
 
 </td>
