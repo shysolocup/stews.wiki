@@ -14,6 +14,9 @@ arguments:
 > > <td> 
 > >
 > > <value `Any`> <br> <index `Number`>
+> >
+> > <br>
+> > 
 > > ```js
 > > .forEach( (value, index) => { } );
 > > ```
