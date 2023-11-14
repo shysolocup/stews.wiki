@@ -12,7 +12,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.filterBy()) filterBy()</b> | `Function` | removes entries that don't pass a check function in another object |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.find()) find()</b> | `Function` | gets a list of indexes where a string shows up |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.first()) first()</b> | `Function` | gets the first entry in the soup |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.flat()) flat()</b> | `Function` | concats arrays into one |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.flat()) flat()</b> | `Function` | concats layers into one object |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.flatMap()) flatMap()</b> | `Function` | it flats and then it maps, duh |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.forEach()) forEach()</b> | `Function` | goes through every entry |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.get()) get()</b> | `Function` | gets an entry by index or key |
