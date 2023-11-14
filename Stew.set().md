@@ -14,7 +14,7 @@ alt names:
 
 arguments:
 > - entry `Any`:<br>
-> index or key to delete
+> index or key to set at
 
 > - value `Any`:<br>
 > value to set
