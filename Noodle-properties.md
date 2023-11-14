@@ -3,7 +3,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.content) content</b> | `String` | the content inside of the noodle |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.words) words</b> | `Number` | the noodle's words |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.length) length</b> | `Number` | the noodle's length |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.length) wordCount</b> | `Number` | the noodle's length |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.wordCount) wordCount</b> | `Number` | number of words in the noodle split by spaces |
 
 ### [source](https://github.com/paishee/stews/tree/main/src/Noodle/properties)
 
