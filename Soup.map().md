@@ -60,6 +60,6 @@ Soup(2) { key1: "abc 123", key2: "def 246" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/filter.js)
+### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/map.js)
 
 <br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
