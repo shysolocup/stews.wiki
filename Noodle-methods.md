@@ -23,39 +23,45 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.getWord()) getWord()</b> | `Function` | gets a word by index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.includes()) includes()</b> | `Function` | checks if it has stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.indexOf()) indexOf()</b> | `Function` | gets the first index of a given word or character |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.indexesOf()) indexesOf()</b> | `Function` | gets all indexes of a given word or character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.indexesOf()) indexesOf()</b> | `Function` | gets all indexes of a given word or character from first to last |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.last()) last()</b> | `Function` | gets the last character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.lastIndexOf()) lastIndexOf()</b> | `Function` | gets the last index of a given word or character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.lastIndexesOf()) lastIndexesOf()</b> | `Function` | gets all indexes of a given word or character from last to first |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.lastWord()) lastWord()</b> | `Function` | gets the last word |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.lastIndexOf()) lastIndexOf()</b> | `Function` | gets the last index of a key |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.map()) map()</b> | `Function` | overwrites all values with something |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.mapKeys()) mapKeys()</b> | `Function` | overwrites all keys with something |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.merge()) merge()</b> | `Function` | merges the stew with other objects |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.pop()) pop()</b> | `Function` | removes the last entry |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.pour()) pour()</b> | `Function` | changes the stew into another data type |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.pull()) pull()</b> | `Function` | adds a new entry to the beginning of the stew |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.push()) push()</b> | `Function` | adds a new entry to the end of the stew |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.rename()) rename()</b> | `Function` | edits a key by index |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replace()) replaces()</b> | `Function` | replaces one instance of a string with something else |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replaceAll()) replacesAll()</b> | `Function` | replaces all instances of a string with something else |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.reverse()) reverse()</b> | `Function` | reverses the order of the stew |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.scoop()) scoop()</b> | `Function` | dynamically deletes multiple entries |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.set()) set()</b> | `Function` | edits a value by index or key |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.shift()) shift()</b> | `Function` | removes the first entry |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.shuffle()) shuffle()</b> | `Function` | randomly rearranges the stew |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.slice()) slice()</b> | `Function` | returns a portion of an array |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.startsWith()) startsWith()</b> | `Function` | checks if a stew starts with stuff |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.stringify()) stringify()</b> | `Function` | works like JSON.stringify() |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.swig()) swig()</b> | `Function` | checks if only one entry passes a given check |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.toJSON()) toJSON()</b> | `Function` | turns the stew into JSON data |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.toLowerCase()) toLowerCase()</b> | `Function` | turns strings into lowercase |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.toString()) toString()</b> | `Function` | turns the stew into a string |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.toUpperCase()) toUpperCase()</b> | `Function` | turns strings into uppercase |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.trim()) trim()</b> | `Function` | removes whitespace from strings in keys and values |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.trimKeys()) trimKeys()</b> | `Function` | removes whitespace from keys |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.trimVals()) trimVals()</b> | `Function` | removes whitespace from values |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.valueOf()) valueOf()</b> | `Function` | gets the value of a key or index |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.vary()) vary()</b> | `Function` | lets you change output depending on the stew's type |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.map()) map()</b> | `Function` | overwrites all characters with something |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.mapWords()) map()</b> | `Function` | overwrites all words with something |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.match()) match()</b> | `Function` | matches a string against a regular expression |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.merge()) merge()</b> | `Function` | merges the noodle with other objects |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.padEnd()) padEnd()</b> | `Function` | adds groups of characters to the end |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.padStart()) padStart()</b> | `Function` | adds groups of characters to the start |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.pop()) pop()</b> | `Function` | removes the last character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.popWord()) popWord()</b> | `Function` | removes the last word |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.pull()) pull()</b> | `Function` | adds something to the start of the noodle |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.push()) push()</b> | `Function` | adds something to the end of the noodle |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.replace()) replace()</b> | `Function` | replaces one instance of a thing with another thing |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.replaceAll()) replaceAll()</b> | `Function` | replaces all instances of a thing with another thing |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.reverse()) reverse()</b> | `Function` | reverses the characters |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.reverseWords()) reverseWords()</b> | `Function` | reverses the words |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.scoop()) scoop()</b> | `Function` | dynamically deletes multiple characters |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.scoopWords()) scoopWords()</b> | `Function` | dynamically deletes multiple words |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.set()) set()</b> | `Function` | edits character by index |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.setWord()) setWord()</b> | `Function` | edits word by index |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.shift()) shift()</b> | `Function` | removes the first character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.shiftWord()) shiftWord()</b> | `Function` | removes the first word |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.shuffle()) shuffle()</b> | `Function` | randomly rearranges characters |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.shuffleWords()) shuffleWords()</b> | `Function` | randomly rearranges words |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.slice()) slice()</b> | `Function` | returns a portion of the noodle |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.split()) split()</b> | `Function` | splits into an array by a character |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.startsWith()) startsWith()</b> | `Function` | checks if it starts with stuff |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.swig()) swig()</b> | `Function` | checks if only one character passes a given check |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.swigWords()) swigWords()</b> | `Function` | checks if only one word passes a given check |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.toLowerCase()) toLowerCase()</b> | `Function` | turns stuff to lowercase |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.toString()) toString()</b> | `Function` | turns it into a string |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.toUpperCase()) toUpperCase()</b> | `Function` | turns stuff uppercase |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.trim()) trim()</b> | `Function` | removes whitespace |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.trimEnd()) trimEnd()</b> | `Function` | removes whitespace from the end |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.trimStart()) trimStart()</b> | `Function` | removes whitespace from the start |
 
-### [source](https://github.com/paishee/stews/tree/main/src/Stew/functions)
+### [source](https://github.com/paishee/stews/tree/main/src/Noodle/functions)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Noodle) </h1>
