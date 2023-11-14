@@ -3,7 +3,7 @@ type: `Function`
 
 arguments:
 > - ?depth `Number`<br>
-> option depth telling it how many layers it should flatten
+> optional depth telling it how many layers it should flatten
 
 <br>
 
