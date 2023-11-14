@@ -59,8 +59,8 @@ console.log(obj.toLowerCase(0, 2));
 <td>
 
 ```js
-Soup(3) [ "a", "a", "b" ] // turns all entries to lowercase
-Soup(3) [ "a", "B", "a" ] // turns only indexes 0 and 2
+Soup(3) [ "a", "b", "c" ] // turns all entries to lowercase
+Soup(3) [ "a", "B", "c" ] // turns only indexes 0 and 2
 ```
 
 </td>
@@ -68,7 +68,7 @@ Soup(3) [ "a", "B", "a" ] // turns only indexes 0 and 2
 
 ```js
 Soup(3) { key1: "val1", key2: "val2", key3: "val3" } // turns all entries to lowercase
-Soup(3) { key1: "val1", key2: "val2", key3: "val3" } // turns only indexes 0 and 2
+Soup(3) { key1: "val1", KEY2: "VAL2", key3: "val3" } // turns only indexes 0 and 2
 ```
 
 </td>
