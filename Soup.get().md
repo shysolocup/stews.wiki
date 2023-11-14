@@ -6,6 +6,12 @@ alt names:
 
 <br>
 
+arguments:
+> - entry `Any`:<br>
+> index or key
+
+<br>
+
 <table>
 <tr>
 <td> <b>list:</b> </td> <td> <b>pair:</b> </td>
