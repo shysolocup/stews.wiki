@@ -33,8 +33,8 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.pull()) pull()</b> | `Function` | adds a new entry to the beginning of the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.push()) push()</b> | `Function` | adds a new entry to the end of the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.rename()) rename()</b> | `Function` | edits a key by index |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replace()) replaces()</b> | `Function` | replaces one instance of a string with something else |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replaceAll()) replacesAll()</b> | `Function` | replaces all instances of a string with something else |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replace()) replace()</b> | `Function` | replaces one instance of a string with something else |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.replaceAll()) replaceAll()</b> | `Function` | replaces all instances of a string with something else |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.reverse()) reverse()</b> | `Function` | reverses the order of the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.scoop()) scoop()</b> | `Function` | dynamically deletes multiple entries |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.set()) set()</b> | `Function` | edits a value by index or key |
