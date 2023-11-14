@@ -1,4 +1,5 @@
 inserts a new entry at a given index<br>
+alternative to [Soup.swig()](https://github.com/paishee/stews/wiki/Soup.swig())<br>
 type: `Function`
 
 alt names:
