@@ -1,4 +1,4 @@
-Noodles are built off of [Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) and includes a majority of their features
+Noodles are built off of [Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) and includes a majority of their features as well as some improved and new ones
 <br>
 
 they work with most types like Strings, Arrays, Objects, Sets, Maps, etc<br>
