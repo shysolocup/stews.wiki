@@ -3,6 +3,7 @@ type: `Function`
 
 alt names:
 - insert()
+- push_at()
 
 <br>
 
