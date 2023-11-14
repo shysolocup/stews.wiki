@@ -1,6 +1,12 @@
 gets the last entry<br>
 type: `Function`
 
+alt names:
+- back()
+- end()
+
+<br>
+
 arguments:
 > - ?offset `Number`<br>
 > optional offset from the last index
