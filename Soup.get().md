@@ -1,6 +1,12 @@
 gets an entry by index or key<br>
 type: `Function`
 
+works the same as:
+```js
+Soup[entry];
+Soup.key
+```
+
 alt names:
 - at()
 
