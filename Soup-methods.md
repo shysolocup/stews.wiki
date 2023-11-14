@@ -9,7 +9,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.endsWith()) endsWith()</b> | `Function` | checks if a soup ends with stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.entryOf()) entryOf()</b> | `Function` | gets the full entry of a key or index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.filter()) filter()</b> | `Function` | removes entries that don't pass a check function |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.filterBy()) filterBy()</b> | `Function` | removes entries off another object |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Soup.filterBy()) filterBy()</b> | `Function` | removes entries that don't pass a check function in another object |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.find()) find()</b> | `Function` | gets a list of indexes where a string shows up |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.first()) first()</b> | `Function` | gets the first entry in the soup |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Soup.flat()) flat()</b> | `Function` | concats arrays into one |
