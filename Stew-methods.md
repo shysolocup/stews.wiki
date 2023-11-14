@@ -4,7 +4,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.chug()) chug()</b> | `Function` | checks if every entry passes a given check |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.clear()) clear()</b> | `Function` | removes every entry |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.copy()) copy()</b> | `Function` | creates a separate copy of the stew |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.delete()) delete()</b> | `Function` | deletes an entry |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.delete()) delete()</b> | `Function` | deletes an entry by key or index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.dump()) dump()</b> | `Function` | dumps data into a file |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.endsWith()) endsWith()</b> | `Function` | checks if a stew ends with stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.entryOf()) entryOf()</b> | `Function` | gets the full entry of a key or index |
