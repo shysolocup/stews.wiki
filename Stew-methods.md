@@ -9,7 +9,7 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.endsWith()) endsWith()</b> | `Function` | checks if a stew ends with stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.entryOf()) entryOf()</b> | `Function` | gets the full entry of a key or index |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.filter()) filter()</b> | `Function` | removes entries that don't pass a check function |
-| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.filterBy()) filterBy()</b> | `Function` | removes entries off another object |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.filterBy()) filterBy()</b> | `Function` | removes entries that don't pass a check function in another object |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.find()) find()</b> | `Function` | gets a list of indexes where a string shows up |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.first()) first()</b> | `Function` | gets the first entry in the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.flat()) flat()</b> | `Function` | concats arrays into one |
