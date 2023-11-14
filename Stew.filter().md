@@ -19,7 +19,9 @@ arguments:
 ```js
 const { Stew } = require('stews');
 
+
 let arr = new Stew([ "abc", "def", "abcdef" ]);
+
 
 console.log(arr.filter( (v, i) => {
     // if it doesn't include "abc" remove it
@@ -33,7 +35,9 @@ console.log(arr.filter( (v, i) => {
 ```js
 const { Stew } = require('stews');
 
+
 let obj = new Stew({ key1: "val1", key2: "valA", key3: "B" });
+
 
 console.log(obj.filter( (k, v, i) => {
     // if it doesn't include "val" remove it
