@@ -12,7 +12,7 @@ arguments:
 
 <br>
 
-| <h3>[methods](https://github.com/paishee/stews/wiki/Noodle-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/random)<h3> |
+| <h3>[methods](https://github.com/paishee/stews/wiki/random-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/random)<h3> |
 | - | - |
 
 <br>
