@@ -1,0 +1,10 @@
+| Name | Type | Description
+| - | - | - |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.content) content</b> | `String` | the content inside of the noodle |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.words) words</b> | `Number` | the noodle's words |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.length) length</b> | `Number` | the noodle's length |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Noodle.length) wordCount</b> | `Number` | the noodle's length |
+
+### [source](https://github.com/paishee/stews/tree/main/src/Noodle/properties)
+
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Noodle) </h1>
