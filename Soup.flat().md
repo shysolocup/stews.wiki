@@ -31,7 +31,9 @@ console.log(arr.flat(2));
 ```js
 const { Soup } = require('stews');
 
+
 let obj = new Soup({ key1: "val1", key2: ["val2"] });
+
 
 console.log(obj.flat());
 console.log(obj.flat(2));
