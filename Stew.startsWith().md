@@ -26,8 +26,12 @@ let arr = new Stew([ "abc", "def" ]);
 console.log(arr.startsWith("bc"));
 
 
+// true because it does start with it
+console.log(arr.startsWith("ab"));
+
+
 // true because it does start with one of them
-console.log(arr.startsWith("bc", "abc"));
+console.log(arr.startsWith("bc", "ab"));
 ```
 
 </td>
@@ -41,6 +45,10 @@ let obj = new Stew({ abc: 0, def: 1 });
 
 
 /// false because it doesn't start with that
+console.log(obj.startsWith("bc"));
+
+
+// true because it does start with it
 console.log(obj.startsWith("bc"));
 
 
