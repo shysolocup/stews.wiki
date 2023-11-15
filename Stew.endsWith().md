@@ -3,7 +3,7 @@ type: `Function`
 
 arguments:
 > - ?values `Any`<br>
-> list of values (array or arguments) to check for<br><br>
+> list of values (array or arguments) to check for<br>
 > if one of them is true it'll return true
 
 <br>
