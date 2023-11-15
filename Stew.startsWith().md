@@ -63,6 +63,7 @@ console.log(obj.startsWith("bc", "abc"));
 ```js
 false
 true
+true
 ```
 
 </td>
@@ -70,6 +71,7 @@ true
 
 ```js
 false
+true
 true
 ```
 
