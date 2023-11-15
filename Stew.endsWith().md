@@ -37,7 +37,7 @@ console.log(arr.endsWith("de", "def"));
 const { Stew } = require('stews');
 
 
-let obj = new Stew({ key1: "abc", key2: "def" });
+let obj = new Stew({ abc: 0, def: 1 });
 
 
 // false because it doesn't end with that
