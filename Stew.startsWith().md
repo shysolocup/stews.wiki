@@ -1,0 +1,73 @@
+checks if it starts with stuff<br>
+type: `Function`
+
+arguments:
+> - ?values `Any`<br>
+> list of values (array or arguments) to check for<br>
+> if one of them is true it'll return true
+
+<br>
+
+<table>
+<tr>
+<td> <b>list:</b> </td> <td> <b>pair:</b> </td>
+</tr>
+<tr>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+
+let arr = new Stew([ "abc", "def" ]);
+
+
+// false because it doesn't start with that
+console.log(arr.startsWith("bc"));
+
+
+// true because it does start with one of them
+console.log(arr.startsWith("bc", "abc"));
+```
+
+</td>
+<td>
+
+```js
+const { Stew } = require('stews');
+
+
+let obj = new Stew({ abc: 0, def: 1 });
+
+
+/// false because it doesn't start with that
+console.log(obj.startsWith("bc"));
+
+
+// true because it does start with one of them
+console.log(obj.startsWith("bc", "abc"));
+```
+
+</td>
+<tr>
+<td>
+
+```js
+false
+true
+```
+
+</td>
+<td>
+
+```js
+false
+true
+```
+
+</td>
+</table>
+
+### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/startsWith.js)
+
+<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
