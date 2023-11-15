@@ -27,11 +27,11 @@ console.log(arr.startsWith("bc"));
 
 
 // true because it does start with it
-console.log(arr.startsWith("ab"));
+console.log(arr.startsWith("abc"));
 
 
 // true because it does start with one of them
-console.log(arr.startsWith("bc", "ab"));
+console.log(arr.startsWith("bc", "abc"));
 ```
 
 </td>
@@ -49,7 +49,7 @@ console.log(obj.startsWith("bc"));
 
 
 // true because it does start with it
-console.log(obj.startsWith("bc"));
+console.log(obj.startsWith("abc"));
 
 
 // true because it does start with one of them
