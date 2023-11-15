@@ -26,6 +26,10 @@ let arr = new Soup([ "abc", "def" ]);
 console.log(arr.endsWith("de"));
 
 
+// true because it does end with it
+console.log(arr.endsWith("def"));
+
+
 // true because it does end with one of them
 console.log(arr.endsWith("de", "def"));
 ```
@@ -44,6 +48,10 @@ let obj = new Soup({ abc: 0, def: 1 });
 console.log(obj.endsWith("de"));
 
 
+// true because it does end with it
+console.log(obj.endsWith("def"));
+
+
 // true because it does end with that
 console.log(obj.endsWith("de", "def"));
 ```
@@ -55,6 +63,7 @@ console.log(obj.endsWith("de", "def"));
 ```js
 false
 true
+true
 ```
 
 </td>
@@ -62,6 +71,7 @@ true
 
 ```js
 false
+true
 true
 ```
 
