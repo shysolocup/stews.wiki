@@ -1,6 +1,11 @@
 merges the soup with other objects<br>
 type: `Function`
 
+alt names:
+- concat()
+
+<br>
+
 arguments:
 > - ?mergers `Any`<br>
 > list of objects (array or arguments) to merge with
