@@ -22,7 +22,7 @@ let arr1 = new Soup([ "a", "b" ]);
 let arr2 = new Soup([ "c", "d" ]);
 let arr3 = new Soup([ "e", "f" ]);
 
-// true because it does end with one of them
+
 console.log(arr1.merge(arr2, arr3));
 ```
 
@@ -33,19 +33,12 @@ console.log(arr1.merge(arr2, arr3));
 const { Soup } = require('stews');
 
 
-let obj = new Soup({ abc: 0, def: 1 });
+let obj1 = new Soup({ a: 0, b: 1 });
+let obj2 = new Soup({ c: 2, d: 3 });
+let obj3 = new Soup({ e: 4, f: 5 });
 
 
-// false because it doesn't end with that
-console.log(obj.endsWith("de"));
-
-
-// true because it does end with it
-console.log(obj.endsWith("def"));
-
-
-// true because it does end with that
-console.log(obj.endsWith("de", "def"));
+console.log(obj1.merge(obj2, obj3));
 ```
 
 </td>
@@ -60,9 +53,7 @@ Soup(6) [ "a", "b", "c", "d", "e", "f" ]
 <td>
 
 ```js
-false
-true
-true
+Soup(6) { a: 0, b: 1, c: 2, d: 3, e: 4, f: 5 }
 ```
 
 </td>
