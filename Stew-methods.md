@@ -41,6 +41,8 @@
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.shift()) shift()</b> | `Function` | removes the first entry |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.shuffle()) shuffle()</b> | `Function` | randomly rearranges the stew |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.slice()) slice()</b> | `Function` | returns a portion of an array |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.sort()) sort()</b> | `Function` | returns a sorted version |
+| <b>[🛈](https://github.com/paishee/stews/wiki/Stew.sortBy()) sortBy()</b> | `Function` | sort by another object |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.startsWith()) startsWith()</b> | `Function` | checks if a stew starts with stuff |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.stringify()) stringify()</b> | `Function` | works like JSON.stringify() |
 | <b>[🛈](https://github.com/paishee/stews/wiki/Stew.swig()) swig()</b> | `Function` | checks if only one entry passes a given check |
