@@ -15,7 +15,7 @@ arguments:
 
 <br>
 
-| <h3>[properties](https://github.com/paishee/stews/wiki/Noodle-properties)</h3> | <h3>[methods](https://github.com/paishee/stews/wiki/Noodle-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/Noodle)<h3> |
+| <h3>[properties](https://github.com/revameg/stews/wiki/Noodle-properties)</h3> | <h3>[methods](https://github.com/revameg/stews/wiki/Noodle-methods)</h3> | <h3>[source](https://github.com/revameg/stews/tree/main/src/Noodle)<h3> |
 | - | - | - |
 
 <br>
@@ -27,4 +27,4 @@ const { Noodle } = require('stews');
 new Noodle("abc 123");
 ```
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/revameg/stews/wiki) </h1>
