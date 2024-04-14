@@ -1,10 +1,10 @@
 # Stews Docs 🍲 
-### [Home](https://github.com/paishee/stews/wiki)
+### [Home](https://github.com/revameg/stews/wiki)
 
 | | |
 |-|-|
-| <b> [🛈](https://github.com/paishee/stews/wiki/Stew) Stew </b> | <b> [🛈](https://github.com/paishee/stews/wiki/Soup) Soup </b> |
-| <b> [🛈](https://github.com/paishee/stews/wiki/Noodle) Noodle </b> | <b> [🛈](https://github.com/paishee/stews/wiki/random) random </b> |
+| <b> [🛈](https://github.com/revameg/stews/wiki/Stew) Stew </b> | <b> [🛈](https://github.com/revameg/stews/wiki/Soup) Soup </b> |
+| <b> [🛈](https://github.com/revameg/stews/wiki/Noodle) Noodle </b> | <b> [🛈](https://github.com/revameg/stews/wiki/random) random </b> |
 | | |
 
 <br>
