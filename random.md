@@ -12,7 +12,7 @@ arguments:
 
 <br>
 
-| <h3>[methods](https://github.com/paishee/stews/wiki/random-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/random)<h3> |
+| <h3>[methods](https://github.com/revameg/stews/wiki/random-methods)</h3> | <h3>[source](https://github.com/revameg/stews/tree/main/src/random)<h3> |
 | - | - |
 
 <br>
@@ -25,4 +25,4 @@ random.int(1, 5);
 random.choice([ "a", "b", "c" ]);
 ```
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/revameg/stews/wiki) </h1>
