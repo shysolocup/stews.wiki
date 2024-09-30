@@ -54,6 +54,6 @@ console.log(random.choice(obj));
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/random/functions/choice.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/random/functions/choice.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/random-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/random-methods) </h1>

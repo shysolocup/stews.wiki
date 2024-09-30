@@ -74,6 +74,6 @@ Stew(3) { key1: "val1", KEY2: "VAL2", key3: "val3" } // turns only indexes 0 and
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/toLowerCase.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/toLowerCase.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

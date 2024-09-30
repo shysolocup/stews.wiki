@@ -64,6 +64,6 @@ Stew(6) { a: 0, b: 1, c: 2, d: 3, e: 4, f: 5 }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/merge.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/merge.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

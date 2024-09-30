@@ -29,6 +29,6 @@ console.log(str.words);
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Noodle/properties/words.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Noodle/properties/words.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Noodle-properties) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Noodle-properties) </h1>

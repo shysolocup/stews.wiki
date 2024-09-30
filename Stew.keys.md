@@ -47,6 +47,6 @@ console.log(obj.keys);
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/properties/keys.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/properties/keys.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-properties) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-properties) </h1>

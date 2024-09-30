@@ -47,6 +47,6 @@ Map(2) { key1 => "val1", key2 => "val2" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/construct/__form.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/construct/__form.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-properties) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-properties) </h1>

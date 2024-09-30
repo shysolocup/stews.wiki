@@ -5,7 +5,7 @@ arguments:
 > - checker `Function`:<br>
 > goes through every entry with the function<br>
 > if it returns false it removes that entry<br>
-> see [Stew.forEach()](https://github.com/paishee/stews/wiki/Stew.forEach()) for more info
+> see [Stew.forEach()](https://github.com/shysolocup/stews/wiki/Stew.forEach()) for more info
 
 <br>
 
@@ -63,6 +63,6 @@ Stew(2) { key1: "val1", key2: "valA" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/filter.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/filter.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

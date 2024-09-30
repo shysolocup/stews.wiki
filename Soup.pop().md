@@ -68,6 +68,6 @@ Soup(3) { a: 1, b: 2, c: 3 }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/pop.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Soup/functions/pop.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Soup-methods) </h1>

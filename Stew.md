@@ -15,7 +15,7 @@ arguments:
 
 <br>
 
-| <h3>[properties](https://github.com/revameg/stews/wiki/Stew-properties)</h3> | <h3>[methods](https://github.com/revameg/stews/wiki/Stew-methods)</h3> | <h3>[source](https://github.com/revameg/stews/tree/main/src/Stew)<h3> |
+| <h3>[properties](https://github.com/shysolocup/stews/wiki/Stew-properties)</h3> | <h3>[methods](https://github.com/shysolocup/stews/wiki/Stew-methods)</h3> | <h3>[source](https://github.com/shysolocup/stews/tree/main/src/Stew)<h3> |
 | - | - | - |
 
 <br>
@@ -32,4 +32,4 @@ new Stew([ "a", "b", "c" ]); // Stew(3) [ "a", "b", "c" ]
 new Stew({ key1: "val1", key2: "val2" }); // Stew(2) { key1: "val1", key2: "val2" }
 ```
 
-<br> <h1> [🢀 Back](https://github.com/revameg/stews/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki) </h1>

@@ -4,7 +4,7 @@ type: `Function`
 arguments:
 > - mapper `Function`:<br>
 > goes through every entry with the function and replaces the value with the return value<br>
-> see [Stew.forEach()](https://github.com/paishee/stews/wiki/Stew.forEach()) for more info
+> see [Stew.forEach()](https://github.com/shysolocup/stews/wiki/Stew.forEach()) for more info
 
 <br>
 
@@ -60,6 +60,6 @@ Stew(2) { key1: "abc 123", key2: "def 246" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/map.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/map.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

@@ -37,6 +37,6 @@ console.log(random.number(1, 5));
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/random/functions/number.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/random/functions/number.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/random-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/random-methods) </h1>

@@ -60,6 +60,6 @@ Soup(2) { key1: "val1", key2: "val3" } // copy
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/copy.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Soup/functions/copy.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Soup-methods) </h1>

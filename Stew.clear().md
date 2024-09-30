@@ -57,6 +57,6 @@ Stew(0) {  } // after
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/clear.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/clear.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

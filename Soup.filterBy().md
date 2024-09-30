@@ -8,7 +8,7 @@ arguments:
 > - checker `Function`:<br>
 > goes through every entry of the given object with the function<br>
 > if it returns false it removes that entry in the main soup<br>
-> see [Soup.forEach()](https://github.com/paishee/stews/wiki/Soup.forEach()) for more info
+> see [Soup.forEach()](https://github.com/shysolocup/stews/wiki/Soup.forEach()) for more info
 
 <br>
 
@@ -67,6 +67,6 @@ Soup(2) { key1: "val1", key3: "val3" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/filterBy.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Soup/functions/filterBy.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Soup-methods) </h1>

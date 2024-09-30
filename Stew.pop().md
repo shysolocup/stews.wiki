@@ -68,6 +68,6 @@ Stew(3) { a: 1, b: 2, c: 3 }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/pop.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/pop.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

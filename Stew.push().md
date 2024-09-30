@@ -65,6 +65,6 @@ Stew(3) { key1: "val1", key2: "val2", key3: "val3" }
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/push.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/push.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

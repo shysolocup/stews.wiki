@@ -65,6 +65,6 @@ console.log(obj.first(1));
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/first.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Soup/functions/first.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Soup-methods) </h1>

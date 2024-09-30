@@ -74,6 +74,6 @@ Soup(3) { KEY1: "VAL1", key2: "val2", KEY3: "VAL3" } // turns only indexes 0 and
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Soup/functions/toUpperCase.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Soup/functions/toUpperCase.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Soup-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Soup-methods) </h1>

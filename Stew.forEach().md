@@ -84,6 +84,6 @@ obj.forEach( (k, v, i) => {
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/forEach.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/forEach.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

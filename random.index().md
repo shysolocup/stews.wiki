@@ -54,6 +54,6 @@ console.log(random.index(obj));
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/random/functions/index.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/random/functions/index.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/random-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/random-methods) </h1>

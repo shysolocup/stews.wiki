@@ -1,5 +1,5 @@
 checks if only one entry passes a given check<br>
-alternative to [Stew.chug()](https://github.com/paishee/stews/wiki/Stew.chug())<br>
+alternative to [Stew.chug()](https://github.com/shysolocup/stews/wiki/Stew.chug())<br>
 type: `Function`
 
 alt names:
@@ -11,7 +11,7 @@ arguments:
 > - checker `Function`:<br>
 > goes through every entry with the function<br>
 > if it returns true then the swig returns true<br>
-> see [Stew.forEach()](https://github.com/paishee/stews/wiki/Stew.forEach()) for more info
+> see [Stew.forEach()](https://github.com/shysolocup/stews/wiki/Stew.forEach()) for more info
 
 <br>
 
@@ -83,6 +83,6 @@ true
 </td>
 </table>
 
-### [source](https://github.com/paishee/stews/blob/main/src/Stew/functions/swig.js)
+### [source](https://github.com/shysolocup/stews/blob/main/src/Stew/functions/swig.js)
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki/Stew-methods) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki/Stew-methods) </h1>

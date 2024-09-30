@@ -15,7 +15,7 @@ arguments:
 
 <br>
 
-| <h3>[properties](https://github.com/paishee/stews/wiki/Soup-properties)</h3> | <h3>[methods](https://github.com/paishee/stews/wiki/Soup-methods)</h3> | <h3>[source](https://github.com/paishee/stews/tree/main/src/Soup)<h3> |
+| <h3>[properties](https://github.com/shysolocup/stews/wiki/Soup-properties)</h3> | <h3>[methods](https://github.com/shysolocup/stews/wiki/Soup-methods)</h3> | <h3>[source](https://github.com/shysolocup/stews/tree/main/src/Soup)<h3> |
 | - | - | - |
 
 <br>
@@ -32,4 +32,4 @@ new Soup([ "a", "b", "c" ]); // Soup(3) [ "a", "b", "c" ]
 new Soup({ key1: "val1", key2: "val2" }); // Soup(2) { key1: "val1", key2: "val2" }
 ```
 
-<br> <h1> [🢀 Back](https://github.com/paishee/stews/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/shysolocup/stews/wiki) </h1>
